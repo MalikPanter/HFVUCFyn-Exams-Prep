@@ -43,10 +43,10 @@ KILDE: [konkret verificeret ordbogsreference]
 
 ## Sådan udvælges stavevarianter
 
-1. **Start med fagets ordforråd**, de ord eleven faktisk møder i sit materiale, plus en afgrænset liste over hyppige danske stave- og grammatikproblemer.
+1. **Start med fagets ordforråd**, de ord eleven faktisk møder i sit materiale, samt konkret dokumenterede fejl i egne afleveringer (fil/side, ingen antagelse om elevens evne). Tilføj almindelige danske stavnings-, bøjnings- og grammatikproblemer. For andre undervisningssprog skal der bruges tilsvarende passende sprog- og ordbogskilder.
 2. **Verificér korrekt stavning** med den officielle [Retskrivningsordbog 5.1 (gældende udgave)](https://ro.dsn.dk/) / [Dansk Sprognævn](https://dsn.dk/) eller en anden relevant, rettighedsmæssigt tilladt kilde. Dokumentér kilde og tilgængelighed. Undlad at påstå, at en form er korrekt, hvis den ikke er kontrolleret.
 3. Generér kun **afgrænsede, plausible fejltyper** (én manglende/ekstra/ombyttet bogstav, e/æ, å/aa hvor relevant, dobbeltkonsonant, sammensætning/mellemrum, nutids-r, sprogfagets karakteristiske fejl). En fejlvariant kan pege på flere korrekte ord: oplist alle rimelige kandidater, **gæt ikke én entydig rettelse**.
-4. Sortér, fjern dubletter, og tag kun validerede opslag med. Afsæt en grænse for omfang, så PDF'en forbliver søgbar og brugbar. Dokumentér antal **verificerede** ord, **genererede** stavevarianter og **tvetydige** opslag. **Sig aldrig `alle mulige stavefejl` eller `alle danske ord`.**
+4. Sortér, fjern dubletter, og tag kun validerede opslag med. **V1.0 pilotmål for et stort Dansk A-opslag: mindst ca. 100 kildekontrollerede opslagsformer, 300 plausible entydige eller tydeligt tvetydige fejlvarianter og 15 relevante grammatik-/retskrivningsproblemer**, hvis kilder og kapacitet tillader det. Det er et praktisk omfangsmål, ikke en officiel eksamensregel eller et krav om at opfinde indhold. Udvid i kontrollerede batches. En reference på fem ord er en lille prototype: markér mindre output som begrænset, angiv antal og dokumentér resterende arbejde. Prioritér korrekthed og elevrelevans frem for kunstigt at nå et tal. Afsæt en grænse for omfang, så PDF'en forbliver søgbar og brugbar. Dokumentér antal **verificerede** ord, **genererede** stavevarianter og **tvetydige** opslag. **Sig aldrig `alle mulige stavefejl` eller `alle danske ord`.**
 5. Tilføj en **grammatiksektion** med relevante regler forklaret på elevsprog, især kontekstvalg som `ligge/lægge`, `nogen/nogle`, `sin/hans/hendes`, nutids-r og sammensatte ord. En statisk PDF kan ikke læse en hel elevsætning og vælge rigtigt automatisk.
 6. Fremhæv at **normalt tilladt stave-/grammatikkontrol** i det tekstbehandlingsprogram, eleven må bruge, sandsynligvis er hurtigere end opslag i en kæmpe PDF. Vær tydelig med forskellen på almindelig korrektur og **forbudte AI-baserede omskrivningsfunktioner**.
 
@@ -67,6 +67,8 @@ Den officielle [hjælpemiddeloversigt (senest opdateret 23. februar 2026)](https
 **Vigtigt:** Konkludér ikke automatisk at en bestemt AI-udarbejdet stavnings-PDF er tilladt ved ethvert hold og hver prøve. Kontroller den konkrete prøves regler, gældende læreplan, skolens instrukser og evt. særlige prøvevilkår. Vurdér altid opdaterede regler for prøveterminen. Formuler aldrig `PDF er garanteret tilladt`.
 
 ## Testkrav
+
+- [ ] Rapportér faktiske antal verificerede opslagsord, unikke stavevarianter og grammatikproblemer. Hvis pilotmålet ikke nås, markér begrænset omfang og årsag. Skeln dokumenterede elevfejl fra genererede plausible varianter.
 
 - [ ] `Ctrl+F("selvføgelig")` finder et opslag, der tydeligt siger `selvfølgelig`.
 - [ ] `Ctrl+F("diskution")` finder `diskussion`.
