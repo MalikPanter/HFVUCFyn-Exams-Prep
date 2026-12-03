@@ -125,6 +125,16 @@ Brug et **syntetisk** datasæt, der indeholder en billedfil med relevant naturfa
 - [ ] 01 laves efter øvrige supplerende PDF'er, hovedindeks sidst; endelige filer, placering, sidetal og søgbarhed kontrolleres.
 - [ ] Mål ved en faktisk elevtest, hvor hurtigt en bruger finder en brugbar forklaring offline. Ca. 10 sekunder er mål, ikke påstået resultat. Gentag efter pilot i andet fag og anden understøttet lagring.
 
+## Test 6 — V1.2: Bredde, dybde og andet fag
+
+- [ ] Bred indholdstriage af alle tilgængelige originaler før dyb prioritering; teknisk registrering tælles ikke som indholdsanalyse.
+- [ ] En stor relevant lærebogs-/lærerressource prioriteres før mindre relevante korte elevbesvarelser; ulæste højværdikilder markeres med fil/sider og restarbejde.
+- [ ] Ingen vigtig verificeret model eller underbegreb ender kun i filregistret; mindst ét konkret opslag pr. central metode. Test også synonymer, variationer og realistiske opgaveverber.
+- [ ] Kompendiet har tilstrækkelig faglig dybde uanset sidetal. Konkrete kildebelagte værkpar eller metodeforbindelser; ingen opdigtede primærtekster.
+- [ ] Hvis større dansk staveopslag ikke kan udvides, genbruges det kildeangivne grundlag som begrænset reference med tælling.
+- [ ] Næste pilot: Matematik på elevens faktiske niveau (se [Matematik C-profil](subjects/matematik-c/README.md) hvis niveau C). Kontrollér V1.1's placering, FAG/PLACERING og de nye faglige krav.
+- [ ] Test i mindst én yderligere understøttet lagringsløsning før bred kompatibilitet påstås.
+
 ## Testrapport
 
 Registrér dato, testansvarlig, lagringsform, fag, hvilke filer der blev tilgået, hvilke checks bestod/fejlede og observerede tekniske begrænsninger. Del aldrig private testdokumenter offentligt.
