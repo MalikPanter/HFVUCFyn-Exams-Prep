@@ -6,6 +6,8 @@ Her samles **offentligt delbare** faglige indgange: kontrollerede kilder, vejled
 
 ## Sådan bruges fagoversigten
 
+**V1.4:** [Genbrugsmatricer pr. planversion](MATRIX_REGISTER.md) — første tre fag og fire planversioner. Brug matchende matrix med aktuel kilde- og årgangskontrol; øvrige fag følger kilderegisteret og fuld research. Alle 16 fagprofiler er fortsat tilgængelige.
+
 **V1.3.1:** Start med [FAGKILDEREGISTER](FAGKILDEREGISTER.md), som giver hver af katalogets 46 fag-/projektindgange konkrete materialefokus, dokumentniveauer og officielle kildestier. Læs derefter [FAGFOKUS_OG_MATERIALE](FAGFOKUS_OG_MATERIALE.md) for søgestøtte i alle katalogets fag og [SUBJECT_REFERENCE_WORKFLOW](../templates/SUBJECT_REFERENCE_WORKFLOW.md) for obligatorisk faglig dækningsmatrix. Den brede oversigt er ikke en officiel liste over kerneemner i alle fag/niveauer; kontrollér altid den konkrete læreplan.
 
 1. Find fag og niveau.
