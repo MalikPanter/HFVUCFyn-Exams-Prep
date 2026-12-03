@@ -11,7 +11,7 @@ Læs også [EXAM_READY_WORKFLOW.md](EXAM_READY_WORKFLOW.md), den obligatoriske V
 - Ét dokument skal kunne læses selvstændigt uden netforbindelse. Kilde-links er supplerende.
 - Materialer fra elevens oprindelige filer citeres ved **præcis original filbetegnelse** og dokumenteret side/afsnit, når det kan udledes.
 - En henvisning til en fil betyder ikke, at filen medfølger PDF-pakken. Angiv altid, hvis den originale fil også skal downloades separat for at kunne åbnes offline.
-- Organisér **referencer virtuelt**, ikke elevens originale mapper og filer. Opret nye supplerende outputfiler i en separat mappe; **rør aldrig originalerne**. Som eneste undtagelse fra placeringen må det nye primære indeks placeres direkte i elevens eksisterende fagmappe, når skriveadgang og brugerens valgte område tillader det.
+- Organisér **referencer virtuelt**, ikke elevens originale mapper og filer. Opret alle nye PDF'er under fagets `AI-Generated/`-mappe; **rør aldrig originalerne**. Hovedindekset ligger direkte i `AI-Generated/`; supplerende PDF'er ligger i en ny `AI-Generated/<kørsel>/`-undermappe. Ingen nye PDF'er placeres løst i fagmappen.
 - Brug tidsstempel og versionsoplysninger i navn/metadata. Overskriv ikke tidligere output.
 
 ## Minimumsleverancer
@@ -20,7 +20,7 @@ Læs også [EXAM_READY_WORKFLOW.md](EXAM_READY_WORKFLOW.md), den obligatoriske V
 
 **Dette er den vigtigste PDF og oprettes TIL SIDST, per fag**, når de andre nye PDF'er allerede er genereret og deres faktiske filnavne/sidetal er kendt. Den må gerne være omfattende, men skal være let at navigere.
 
-- **Placering:** Direkte øverst i elevens eksisterende fagmappe som en helt ny fil (hvis oprettelse i den valgte lagring er mulig), **ikke blandet med de supplerende PDF'er**. Hvis der ikke er fagmapper, brug en ny fagopdelt outputmappe uden at ændre originalerne. Hvis skrivning ikke er mulig, levér index-PDF'en **særskilt i samtalen** til manuel placering.
+- **Placering:** Direkte i fagets `AI-Generated/`-mappe som en helt ny fil med unik dato/version (hvis oprettelse i den valgte lagring er mulig), uden for den daterede undermappe med supplerende PDF'er. Hvis der ikke er fagmapper, brug en ny fagopdelt outputmappe uden at ændre originalerne. Hvis skrivning ikke er mulig, levér index-PDF'en **særskilt i samtalen** til manuel placering.
 - **Omfang:** Alle faktisk gennemgåede originale dokumenter, **selvstændige JPG/JPEG/PNG/WEBP-billedfiler**, indlejrede figurer, præsentationer, tilgængelige audio/video + alle nye AI-genererede PDF'er. **Alle fundne originale filer skal med i filoversigten, uanset om indholdet kunne analyseres.** Angiv utilgængelige/ikke-gennemgåede filer som begrænsninger; intet må gemmes bag en falsk påstand om fuldstændighed.
 - **Opgaveorienteret opslag:** Faktiske søgestrenge med almindelige elevspørgsmål, opgaveverber og fagord; kort direkte svar/metode; 1–3 bedste verificerede kilder med begrundet rang og præcis placering, derefter øvrige referencer. Rå teksttræf i separat register. Søgning er eksakt tekst, ikke semantisk.
 - **Indhold:** En kort startside med `SÅDAN SØGER DU`, indholdsfortegnelse, **alfabetisk emneindeks**, tematisk emneoversigt, oversigt over kildetyper og henvisninger til AI-PDF'er.
@@ -139,6 +139,6 @@ Rapporten skal tydeligt oplyse, om resultatet dækker en **udvalgt mappe** eller
 
 ## Versionering uden at ændre originaler
 
-Forslag: `Historie/AI-Generated/2026-11-16-01/`, derefter `2026-11-16-02/`, til **supplerende** PDF'er, mens `Historie/00_FIND_ALT_HER_HISTORIE_2026-11-16-01.pdf` ligger synligt i fagmappen. Datoen er et eksempel. Brug nye mapper og unikke filnavne ved hver kørsel; aldrig overskrivning eller automatisk arkivering/flytning af ældre filer. Hvis der ligger flere tidligere indeksfiler, skal eleven kunne identificere den nyeste version.
+Forslag: `Historie/AI-Generated/2026-11-16-01/`, derefter `2026-11-16-02/`, til **supplerende** PDF'er, mens `Historie/AI-Generated/00_FIND_ALT_HER_HISTORIE_2026-11-16-01.pdf` ligger synligt i AI-Generated-mappen. Datoen er et eksempel. Brug nye mapper og unikke filnavne ved hver kørsel; aldrig overskrivning eller automatisk arkivering/flytning af ældre filer. Hvis der ligger flere tidligere indeksfiler, skal eleven kunne identificere den nyeste version.
 
 Hvis ChatGPT ikke har adgang til at gemme i brugerens foretrukne lagring, leveres PDF'erne som **downloadbare filer i samtalen**, uden at kræve en ny udbyder.
