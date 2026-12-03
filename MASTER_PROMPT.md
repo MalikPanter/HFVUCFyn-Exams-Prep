@@ -106,12 +106,15 @@ Lav følgende selvstændige **søgbare, offline-læsbare PDF'er**. Brug klare ti
 - `04_REPETITIONSNOTER_[dato].pdf`: Koncise, originale forklaringer og **fagspecifikke metoder** til de emner, hvor supplerende noter faktisk hjælper. Markér AI-skrevne forklaringer og kildegrundlag.
 - `05_EKSAMENSOVERSIGT_[dato].pdf`: **Fag- og prøvespecifik** prøveform, officielle faglige mål og bedømmelseskriterier i let elevsprog (\"Hvad bliver jeg bedømt på?\"), konkrete tydeligt mærkede eksempler og relevante hjælpemiddelregler **kun når verificeret**; ellers tydelig tjekliste til skolen.
 - `06_OFFLINE_STUDIEKOMPENDIUM_[dato].pdf`: En samlet, selvstændig og søgbar PDF med korte originale forklaringer af de emner, der faktisk er behandlet i materialet, samt de supplerende emner der tydeligt er markeret. Indholdet skal kunne bruges til repetition **uden at åbne de oprindelige filer eller internettet**. Henvis stadig til kilder. Kopiér ikke ophavsretligt beskyttede lærebøger i større omfang.
+- `07_STAVE_OG_GRAMMATIKOPSLAG_<FAG>_<DATO-OG-VERSION>.pdf` — **VALGFRI** ved skriftlige prøver, hvor stavning/grammatik er relevant, især Dansk A. Et søgbart offline-opslag med relevante **sandsynlige fejlstavninger → kontrolleret korrekt ord**, plus en separat grammatiksektion med ord, hvor svaret afhænger af sætningen. Generér kun hvis relevant for faget og ønsket/nyttigt for eleven; følg `templates/STAVE_OG_GRAMMATIKOPSLAG.md`. Det må ikke fremstilles som en komplet ordbog eller som 'alle mulige stavefejl'. Placér i den nye AI-Generated-undermappe **før** hovedindekset bygges, så både ord og den nye fil kan findes fra hovedindekset. Korrekt stavning skal kildekontrolleres, og intet beskyttet ordbogsmateriale må massegenudgives.
 
 Hvis et dokument ikke kan laves forsvarligt, opret i stedet en kort PDF, der forklarer hvorfor, og hvad der mangler. Opret ikke en tom rapport, der ser færdig ud. Du må opdele store dokumenter i mindre PDF'er, men behold et dækkende hovedindeks. **Ingen JSON-, HTML-, DOCX- eller andre obligatoriske elev-outputfiler.**
 
 Gem de **supplerende** PDF'er i en **ny** output-undermappe for faget, fx `Historie/AI-Generated/2026-11-16-01/`, når den valgte tjeneste tillader oprettelse. Som eneste planlagte undtagelse placeres den nye `00_FIND_ALT_HER`-PDF direkte øverst i den eksisterende fagmappe, hvis det er muligt uden at ændre andre filer. Ellers leveres PDF'erne til download i samtalen. Brug aldrig en eksisterende filsti som output uden at sikre, at det er en ny fil. Hvis PDF-generering er teknisk utilgængelig, forklar begrænsningen ærligt; påstå ikke at have oprettet filer.
 
 ### G. Offline og eksamensregler
+
+**Stave- og grammatikopslag:** Undersøg, om dette fag har en relevant skriftlig prøve, og om et offline-opslagsark med plausible stavefejl faktisk vil hjælpe. For eksempel er `selvføgelig` et søgeord, der skal pege på korrekt `selvfølgelig`; `ligger` og `lægger` er derimod begge gyldige ord, som kræver sammenhæng. En statisk PDF med `Ctrl+F` **retter ikke automatisk en ukendt stavefejl**; varianten skal stå eksplicit i søgeteksten. Lav en realistisk, kurateret liste med kontrollerede stavemåder (fx via Dansk Sprognævns gældende Retskrivningsordbog), ikke et uvalideret løfte om alle danske ord/fejl. Læs `templates/STAVE_OG_GRAMMATIKOPSLAG.md`. Den gældende [hjælpemiddeloversigt fra 7. april 2026](https://uvm.dk/media/odslzaxr/260407-25_31776-4-hjaelpemiddeloversigt-til-de-gymnasiale-proever-2026-april-2002218_1_1.pdf) giver rammerne for almindelig stavekontrol og begrænser avanceret tekstgenerering. Kontroller hjælpemidler på ny ved elevens termin; PDF'en er ikke automatisk tilladt ved alle prøver.
 
 Mine PDF'er skal kunne **læses og søges uden internet** efter download. Undgå løsninger, der kun fungerer via cloud-links. Filerne skal kunne læses hver for sig. Eksterne links må gerne være med som kilder, men væsentlig information må ikke kun eksistere bag links.
 
@@ -147,4 +150,4 @@ Begynd med at kontrollere, hvilke af de nødvendige kilder og elevfiler du fakti
 
 ---
 
-**Projektversion:** 0.7 · 2026-11-16. Se også [PDF-specifikation](templates/PDF_OUTPUT_SPEC.md) og [privacy og copyright](PRIVACY_AND_COPYRIGHT.md).
+**Projektversion:** 0.8 · 2026-12-03. Se også [PDF-specifikation](templates/PDF_OUTPUT_SPEC.md) og [privacy og copyright](PRIVACY_AND_COPYRIGHT.md).
