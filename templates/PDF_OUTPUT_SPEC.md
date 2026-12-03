@@ -75,6 +75,8 @@ Rapporten skal tydeligt oplyse, om resultatet dækker en **udvalgt mappe** eller
 
 ### `05_EKSAMENSOVERSIGT_ÅÅÅÅ-MM-DD.pdf`
 
+**OBLIGATORISK:** Hvis faget har både mundtlig og skriftlig prøve, medtag to **selvstændige, tydeligt navngivne dele** `MUNDTLIG` og `SKRIFTLIG`. Hver del skal indeholde dens egne verificerede krav, vurderingskriterier, øvevejledning, kildehenvisninger og tilladte hjælpemidler. Forbered begge dele, ikke bare den prøveform som tilfældigvis dominerer elevens noter. Hvis kun én form er dokumenteret, undlad at opfinde en ekstra.
+
 - **For hver konkret prøve**: Skriv hvilken fag-/niveau-/uddannelses- og læreplansårgang der er undersøgt, og om dens gyldighed er verificeret for elevens termin.
 - **Hvad bliver du bedømt på?** Forklar punkt 2.1 og 4.3 i den gældende læreplan i elevsprog og henvis til officielt dokument og præcist punkt. Skeln mellem bedømmelseskriterier og generelle tips.
 - Forklar **hvad eleven kan gøre i praksis** for at demonstrere kriterierne, men mærk AI-eksempler som vejledende, ikke som autentiske prøveopgaver.
@@ -84,6 +86,9 @@ Rapporten skal tydeligt oplyse, om resultatet dækker en **udvalgt mappe** eller
 - **Ingen** generalisering om, at PDF'er altid må anvendes under prøven.
 
 ### `06_OFFLINE_STUDIEKOMPENDIUM_ÅÅÅÅ-MM-DD.pdf`
+
+- Giv for relevante centrale emner korte dele med **`Til den mundtlige prøve: det skal du kunne forklare`** og **`Til den skriftlige prøve: det skal du kunne skrive/løse`**, når begge findes. Medtag tydeligt mærkede AI-øvelsesspørgsmål, modeller og metodeeksempler, ikke opdigtede officielle prøveoplæg.
+- Sørg for, at hovedindekset kan finde disse øveafsnit med søgeordene `mundtlig` og `skriftlig` og nøjagtige sidehenvisninger.
 
 - **Vægt fagets dokumenterede kompetencer og bedømmelseskriterier**, ikke bare en generisk emneliste; medtag praktiske metoder, tekstanalyse, kilder, regnebegrundelser eller forsøgsdata efter faget.
 - Ét selvstændigt søgbart hæfte med korte, selvstændigt formulerede forklaringer af de emner, som reelt kunne udledes af elevens dokumenter og verificerede læreplanskrav.
