@@ -155,6 +155,18 @@ Brug et **syntetisk** datasæt, der indeholder en billedfil med relevant naturfa
 - [ ] Kildeindgange og materialesøgeforslag bliver ikke fremstillet som officielle krav eller bekræftet aktuelt HF & VUC FYN-udbud.
 - [ ] Find fagets karakteristiske materialer og omsæt dem til øvelser, ikke generiske fagordsoversigter. Skeln egen elevproduktion og faktisk dokumenteret empiri fra syntetiske eksempler.
 
+## Test 9 — V1.4: Genbrug, kildedybde og afleveringsport
+
+- [ ] Match planår, niveau og uddannelsestype mod officiel kilde. Genbrug præcist matchende uændret matrix. Dansk 2017: 83 ID'er, 2026: 76 ID'er plus dokumenterede valg fra bruttolisten. Matematik C 2024: 67; Engelsk B 2024: 47. Antal interne kontrolpunkter, ikke officielle antal mål.
+- [ ] Alle ID'er afstemt mod 03, også mangler; lokal evidens og studiepakke-status er separate. Ingen samlegruppe erstatter enkelte rækker. Ukendt planår og afvigende krav står betinget.
+- [ ] Samme inputdatasæt til sammenligning, eller dokumentér nye/ændrede/manglende filer og forskellig nævner. Ingen fejlslutning om bedre analyse ud fra øget antal originaler.
+- [ ] Uændrede kildepassager genbruges kun med verificerbar kilde/side og dokumenteret fremdrift; prioritér nye/ændrede filer og ulæste højværdikilder. Ingen sænkning af faglig dybde alene pga. research.
+- [ ] Syntetisk metodeark med ukendt ophav analyseres og registreres; korrekt indhold kan anvendes som træning uden lokal undervisningsevidens. Ingen automatisk udelukkelse pga. AI-lignende stil.
+- [ ] Afstem hver leveret 07-variant og alle centrale emner/mangler i 00 med faktisk side. Test isoler x/isolér x/find x, svensk/norsk og selvføgelig/diskution/interresant hvor relevante.
+- [ ] Kontrollér matematiske definitioner, betingelser og facit. Syntetisk test: x=2 må ikke erstattes af 0x=0 som ækvivalent ligning. Grafens koordinater og enheder kontrolleres.
+- [ ] Kontrollér at 01 faktisk gemmes efter øvrige supplerende PDF'er, 00 sidst. Bekræft navne, placering og dokumenternes faktiske status.
+- [ ] Slutrapport angiver faktisk læst projektversion, profil-/matrixstier, planår, ID-afstemning, filstatus, søgetest, faglig kontrol og konkrete restpunkter.
+
 ## Testrapport
 
 Registrér dato, testansvarlig, lagringsform, fag, hvilke filer der blev tilgået, hvilke checks bestod/fejlede og observerede tekniske begrænsninger. Del aldrig private testdokumenter offentligt.
