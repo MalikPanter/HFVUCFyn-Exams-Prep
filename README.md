@@ -80,6 +80,13 @@ Den viser **hvilket emne → hvilken fil → hvilken side, figur, slide eller vi
 | **Repetitionsnoter** | Korte forklaringer – også fra relevante billeder, lyd- og videoindhold |
 | **Eksamensoversigt** | Prøveform, hjælpemidler og **hvad du bliver bedømt på** |
 | **Offline-studiekompendium** | De vigtigste emner forklaret uden internet eller originale filer |
+| **Stave- og grammatikopslag (valgfri)** | Søg efter typiske fejlstavninger og find korrekt ord; forklar også fx *ligger* versus *lægger* |
+
+## ✍️ Ekstra til skriftlige prøver: stavehjælp
+
+I relevante skriftlige fag kan ChatGPT også lave **en ekstra, offline-søgbar stave- og grammatik-PDF**. Skriv fx `selvføgelig` med `Ctrl+F`, og se den korrekte form **selvfølgelig**, hvis denne fejlvariant er medtaget. Den skal også forklare ord som `ligger/lægger`, hvor **begge stavemåder er rigtige**, men kun én passer i sætningen.
+
+Dette er en **valgfri studiehjælp**, ikke et løfte om *alle danske ord og alle fejlstavninger*. En almindelig PDF kan kun finde de stavevarianter, der står som søgbar tekst. ChatGPT skal kontrollere korrekte stavemåder i en troværdig kilde og kontrollere regler for **netop din eksamen**. Se [kravene til staveopslaget](templates/STAVE_OG_GRAMMATIKOPSLAG.md).
 
 ## 🔎 Find noget på 5 sekunder
 
@@ -113,6 +120,7 @@ ChatGPT kan ikke nødvendigvis åbne alle filer eller lagertjenester. Det skal f
 
 - [Fuld masterprompt](MASTER_PROMPT.md)
 - [Sådan håndteres billeder, video, lyd og søge-PDF](templates/MULTIMEDIA_AND_INDEX_WORKFLOW.md)
+- [Stave- og grammatikopslag for skriftlige fag](templates/STAVE_OG_GRAMMATIKOPSLAG.md)
 - [Alle HF-fag og valgfag](subjects/FAGKATALOG.md)
 - [Hvordan bedømmes de forskellige fag?](exam-guidelines/BEDOEMMELSE_OG_FAGLIGE_KRAV.md)
 - [Hvad er en undervisningsbeskrivelse?](exam-guidelines/UNDERVISNINGSBESKRIVELSE.md)
@@ -121,7 +129,7 @@ ChatGPT kan ikke nødvendigvis åbne alle filer eller lagertjenester. Det skal f
 - [Ofte stillede spørgsmål](FAQ.md)
 - [Privatliv og ophavsret](PRIVACY_AND_COPYRIGHT.md)
 
-**Status: V0.7 – første store pilottest har verificeret PDF-produktion og versionsmapper, men afsløret fejl i totaloptælling af selvstændige billedfiler og fagligt uvedkommende søgeresultater. Der er nu tilføjet obligatorisk kildeafstemning og faglig afgrænsning. En ny test er nødvendig.** Dette er et uafhængigt elevprojekt og ikke en officiel HF & VUC FYN-tjeneste.
+**Status: V0.8 – valgfrit stave- og grammatikopslag til skriftlige fag er tilføjet og afventer praktisk PDF-test. V0.7's kendte kvalitetstjek for kildeafstemning og faglig relevans gælder stadig.** Dette er et uafhængigt elevprojekt og ikke en officiel HF & VUC FYN-tjeneste.
 
 ---
 
