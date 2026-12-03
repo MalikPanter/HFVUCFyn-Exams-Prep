@@ -1,10 +1,10 @@
-# Eksamensklar viden og kvalitet — V1.0
+# Eksamensklar viden og kvalitet — V1.1
 
 Gælder alle HF-fag og faktisk verificerede prøveformer. Dette er arbejdsstandarden for masterprompten; ingen nye obligatoriske elev-PDF'er. Formålet er at gøre viden anvendelig, ikke blot søgbar.
 
 ## 1. Start med kravene
 
-Efter afgrænsning af elevens valgte mappe: fastlæg fag, niveau, uddannelsestype, læreplan, overgangsregler og prøveformer så vidt verificerbart. Hent officielle faglige mål, kernestof, bedømmelse, prøveform og hjælpemidler **før faglig prioritering og produktion**. Manglende oplysninger stopper ikke al gennemgang: angiv arbejdsgrundlag og usikkerhed, og fortsæt med verificerede dele. Skeln mellem undervisningsbeskrivelse, gældende regler, vejledninger, lokale skabeloner og AI-eksempler.
+Brug `FAG` til at vælge fag og `PLACERING` til at afgrænse noternes mappe/sti/link. Fagets navn behøver ikke matche mappenavnet. Efter afgrænsning af elevens valgte mappe: fastlæg fag, niveau, uddannelsestype, læreplan, overgangsregler og prøveformer så vidt verificerbart. Hent officielle faglige mål, kernestof, bedømmelse, prøveform og hjælpemidler **før faglig prioritering og produktion**. Manglende oplysninger stopper ikke al gennemgang: angiv arbejdsgrundlag og usikkerhed, og fortsæt med verificerede dele. Skeln mellem undervisningsbeskrivelse, gældende regler, vejledninger, lokale skabeloner og AI-eksempler.
 
 Undersøg også autentiske tidligere prøveopgaver, offentliggjorte evalueringer, Råd og vink, fagkonsulent- og censorvejledninger for den rigtige uddannelse/niveau/version. Se [officielle evalueringer](https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/proever-og-eksamen/censor-og-bedoemmelse-af-proever/evaluering-af-proever/), [EMU Dansk HF](https://emu.dk/hf/dansk/proever-og-eksamen) og [Prøvebanken](https://prøvebanken.dk/). De to første er offentlige indgange; Prøvebanken har adgangsbegrænsninger. Brug kun lovligt tilgængelige kilder og opgaver eleven allerede har delt; omgå ikke login eller genudgiv beskyttede opgavesæt. Angiv år, kilde, genre/opgavetype, verificeret indhold og hvad det betyder for træning. Hvis ikke tilgængelig: markér det. Historiske opgaver er træning, **ikke en forudsigelse af kommende eksamensspørgsmål**. En vejledning er ikke en bindende regel.
 
@@ -44,7 +44,7 @@ For humanistiske fag: opbyg et netværk over faktisk læste værker, tema, perio
 - 06: selvstændige forklaringer på tre niveauer, konkrete eksempler, perspektiverings-/metodeforbindelser, mundtlig/skriftlig anvendelse.
 - 07: valgfri udvidet stave- og grammatikreference efter særskilt spec.
 - 01: generér sidst blandt supplerende PDF'er, efter de faktisk er klar; hovedindekset må stå som planlagt, endnu ikke verificeret, indtil det er genereret. Det endelige chatresumé oplyser faktisk status.
-- 00: generér hovedindekset sidst efter validering af supplerende PDF'er. Ingen nye obligatoriske dokumenttyper.
+- 00: generér hovedindekset sidst efter validering af supplerende PDF'er. Gem direkte i fagets `AI-Generated/`-mappe med unik dato/version; 01–07 ligger i `AI-Generated/<kørsel>/`. Ingen nye PDF'er i fagmappens rod. Behold gamle indeks på deres oprindelige placering. Ingen nye obligatoriske dokumenttyper.
 
 ## 6. Gør hovedindekset brugbart på sekunder
 
