@@ -6,6 +6,8 @@ Læs også [EXAM_READY_WORKFLOW.md](EXAM_READY_WORKFLOW.md), den obligatoriske V
 
 Læs også [SUBJECT_REFERENCE_WORKFLOW](SUBJECT_REFERENCE_WORKFLOW.md) (V1.3). Fagets officielle reference- og dækningsmatrix bestemmer, hvad der skal findes og forklares; også manglende kerneemner skal fremgå. Skeln lokal evidens og studiepakke-dækning.
 
+V1.4: [Genbrug og afleveringskontrol](REFERENCE_REUSE_AND_QA.md) er obligatorisk. 03 bevarer alle valgte matrix-ID'er, 00 indekserer samtlige centrale emner/mangler samt alle leverede 07-varianter med faktiske sider, 02 skelner proveniens/relevans og analyseomfang. 01 skal færdiggøres og gemmes efter alle øvrige supplerende PDF'er; 00 gemmes sidst.
+
 ## Grundprincipper
 
 - **Ingen obligatorisk app, registrering, download af værktøj, JSON, DOCX, HTML eller indeksdatabase.**
@@ -67,7 +69,7 @@ Rapporten skal tydeligt oplyse, om resultatet dækker en **udvalgt mappe** eller
 
 ### `03_LAEREPLANSDAEKNING_ÅÅÅÅ-MM-DD.pdf`
 
-**V1.3:** Medtag alle verificerede mål, kernestofpunkter og relevante prøve-/produktkrav som rækker med officielle afsnit, lokal evidens og separat studiepakke-status, metode, faktisk kilde/side og mangler. Angiv ikke dokumenteret undervisning alene pga. formelsamling eller AI-supplement.
+**V1.4:** Genbrug matchende kildekontrolleret matrix fra `subjects/MATRIX_REGISTER.md`; afstem alle valgte ID'er og bevar status pr. række, ikke kun emnegruppe. Medtag alle verificerede mål, kernestofpunkter og relevante prøve-/produktkrav som rækker med officielle afsnit, lokal evidens og separat studiepakke-status, metode, faktisk kilde/side og mangler. Angiv ikke dokumenteret undervisning alene pga. formelsamling eller AI-supplement.
 
 - Hvis der ligger en faktisk **undervisningsbeskrivelse** i det valgte materiale, så tilføj en sektion med holdets gennemgåede forløb og match med elevens dokumenter. Hvis den ikke kunne findes, sig det uden at forveksle fravær af noter med fravær af undervisning.
 - Medtag et selvstændigt **kompetence- og metodeindeks**: faglige mål, konkrete måder at demonstrere dem på og dokumenteret elevmateriale. Et simpelt emneord er ikke nok til at konkludere, at kompetencen er dækket.
