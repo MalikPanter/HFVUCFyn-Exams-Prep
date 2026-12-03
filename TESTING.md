@@ -44,7 +44,7 @@ Brug et **syntetisk** datasæt, der indeholder en billedfil med relevant naturfa
 
 - [ ] PDF'er genereres som **reelle PDF-filer** og ikke kun tekst med endelsen `.pdf`.
 - [ ] Hver PDF åbner uden login og uden netforbindelse.
-- [ ] Én ny, tydeligt navngivet `00_FIND_ALT_HER_<FAG>_...` PDF **pr. fag** er den primære indgang (øverst i fagmappen, når dette kan lade sig gøre).
+- [ ] Én ny, tydeligt navngivet `00_FIND_ALT_HER_<FAG>_...` PDF **pr. fag** er den primære indgang (direkte i `AI-Generated/`, uden for versionsundermappen, når dette kan lade sig gøre).
 - [ ] De øvrige PDF'er ligger i en ny `AI-Generated/<kørsel>/`-undermappe eller leveres separat til download, ikke løst blandt originale dokumenter.
 - [ ] Generering sker i rækkefølgen **inventar/analyse → virtuel organisering → supplerende PDF'er → samlet søge-PDF sidst**.
 - [ ] Det sidste indeks indeholder **både originaler, billeder, medier og faktisk genererede PDF'er**.
@@ -100,6 +100,9 @@ Brug et **syntetisk** datasæt, der indeholder en billedfil med relevant naturfa
 - [ ] Ved opdatering: `Hvad er nyt siden sidst?`, kun dokumenterede ændringer, og korrekt håndtering af manglende sammenligningsgrundlag.
 
 ## Test 4 — Beskyttelse og opdatering
+
+- [ ] Start- og opdateringsprompt bruger `FAG` og `PLACERING`. Fagets navn kan være forskelligt fra mappens navn.
+- [ ] Alle nye PDF'er ligger under `AI-Generated/`: hovedindekset direkte i mappen, øvrige PDF'er i ny dateret versionsundermappe. Ingen nye PDF'er i fagmappens rod. Eksisterende indeks og tidligere versioner er uændrede.
 
 - [ ] Ingen originale filer overskrevet, redigeret, slettet, omdøbt eller flyttet.
 - [ ] Output ligger i ny separat mappe eller leveres i samtalen til download.
