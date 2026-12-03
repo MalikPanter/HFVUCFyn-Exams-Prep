@@ -65,6 +65,16 @@ Brug et **syntetisk** datasæt, der indeholder en billedfil med relevant naturfa
 - [ ] Eleven kan forstå en kompleks forklaring uden at kende emnet i forvejen.
 - [ ] Det faglige indhold er ikke blevet så forenklet, at det er forkert eller misvisende.
 
+## Test 3e — Både mundtlig og skriftlig eksamen
+
+- [ ] Hvis gældende læreplan faktisk har **begge prøveformer**, forbereder pakken **begge** og skelner deres kompetencer, bedømmelseskriterier, hjælpemidler og øvevejledninger.
+- [ ] `05_EKSAMENSOVERSIGT` har separate tydelige afsnit `MUNDTLIG` og `SKRIFTLIG` for fag med begge prøver.
+- [ ] Kompendiet indeholder eksempler på **hvad eleven skal kunne forklare mundtligt** og **hvad eleven skal kunne skrive/beregne skriftligt**, med konkrete relevante originalkilder.
+- [ ] Hovedindekset finder disse afsnit på `mundtlig` og `skriftlig` og peger på verificerede sidehenvisninger.
+- [ ] Reelle prøveformer, årgang, regler og bedømmelse er verificeret; **opfind ikke skriftlig eller mundtlig prøve i fag der ikke har den**.
+- [ ] Stave- og grammatik-PDF'en er kun et valgfrit supplement til den **skriftlige** del.
+- [ ] Manglende dækning af en faktisk prøveform medfører `DELVIST FÆRDIG` i slutrapporten.
+
 ## Test 3d — Stave- og grammatikopslag (valgfrit)
 
 - [ ] Kun relevante **skriftlige** fag får ekstra PDF, hvis eleven har brug for den.
