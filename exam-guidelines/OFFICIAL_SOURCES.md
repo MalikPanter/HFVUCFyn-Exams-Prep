@@ -1,16 +1,17 @@
 # Officielle kilder — kildeoversigt
 
-*Senest kontrolleret: 2026-11-16. Kontrollér altid opdateringsdatoer ved faktisk brug.*
+*Senest kontrolleret: 2026-12-03. Kontrollér altid opdateringsdatoer ved faktisk brug.*
 
 | Område | Officiel kilde | Anvendelse |
 |---|---|---|
 | Lokale eksamensoplysninger | [HF & VUC FYN: HF-eksamen](https://www.vucfyn.dk/studieinfo/eksamen/hf-eksamen/) | Lokale administrative og praktiske oplysninger |
-| Gældende hjælpemiddelregler | [STUK: Hjælpemiddeloversigt, 23. februar 2026 (PDF)](https://uvm.dk/media/iuppxvjr/260223-hjaelpemiddeloversigt-til-gymnasiale-proever.pdf) | Overordnede regler, undtagelser og fagspecifikke hjælpemidler |
+| Gældende hjælpemiddelregler | [STUK: Hjælpemiddeloversigt, 7. april 2026 (PDF)](https://uvm.dk/media/odslzaxr/260407-25_31776-4-hjaelpemiddeloversigt-til-de-gymnasiale-proever-2026-april-2002218_1_1.pdf) | Overordnede regler, undtagelser og fagspecifikke hjælpemidler |
 | Fag på toårigt hf | [Læreplaner til hf](https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/fag-og-laereplaner/hf-laereplaner/) | Vælg korrekt fag, niveau og læreplansår |
 | Fag på hf-enkeltfag | [Læreplaner til hf-enkeltfag](https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/fag-og-laereplaner/hf-e-laereplaner/) | Vælg korrekt fag, niveau og læreplansår |
 | Valgfag og særlige fag | [Læreplaner til valgfag](https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/fag-og-laereplaner/valgfag-laereplaner/) | Find fagspecifikke niveauer, versioner og vejledninger |
 | Bedømmelseskrav | [Censur og bedømmelse](https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/proever-og-eksamen/censor-og-bedoemmelse-af-proever/) | Censorrollen, information om faglige vurderinger |
 | Undervisningsbeskrivelse | [Vejledning, opdateret februar 2026 (PDF)](https://uvm.dk/media/l3qp5ayr/260304-vejledning-til-studieplan-og-undervisningsbeskrivelser-paa-de-gymnasiale-uddannelser.pdf) | Hvordan holdets gennemgåede forløb indgår i elevens og censors prøvegrundlag |
+| Officiel retskrivning | [Dansk Sprognævn: Retskrivningsordbogen 5.1](https://ro.dsn.dk/) | Korrekt stavning, bøjning og retskrivningsregler; respekter rettigheder til ordlister |
 | Hjælpemidler — opdateringer | [Ministeriets aktuelle hjælpemiddelside](https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/proever-og-eksamen/afholdelse-af-proever/hjaelpemidler-til-gymnasiale-proever/) | Kontrollér den senest gældende PDF for prøve og termin |
 
 Se også [bedømmelsesmetoden](BEDOEMMELSE_OG_FAGLIGE_KRAV.md), [fagkataloget](../subjects/FAGKATALOG.md) og [research-status](RESEARCH_STATUS_2026-11-16.md).
