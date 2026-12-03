@@ -4,6 +4,8 @@
 
 Læs også [EXAM_READY_WORKFLOW.md](EXAM_READY_WORKFLOW.md), den obligatoriske V1.0-standard for kildeprioritering, dyb analyse, opgaveorienterede opslag og genoptagelse.
 
+Læs også [SUBJECT_REFERENCE_WORKFLOW](SUBJECT_REFERENCE_WORKFLOW.md) (V1.3). Fagets officielle reference- og dækningsmatrix bestemmer, hvad der skal findes og forklares; også manglende kerneemner skal fremgå. Skeln lokal evidens og studiepakke-dækning.
+
 ## Grundprincipper
 
 - **Ingen obligatorisk app, registrering, download af værktøj, JSON, DOCX, HTML eller indeksdatabase.**
@@ -64,6 +66,8 @@ Medtag kildetype, faktisk gennemgåede sider/intervaller, metode (tekstmatch vs.
 Rapporten skal tydeligt oplyse, om resultatet dækker en **udvalgt mappe** eller hele den ønskede samling. Enhver begrænsning skal fremgå.
 
 ### `03_LAEREPLANSDAEKNING_ÅÅÅÅ-MM-DD.pdf`
+
+**V1.3:** Medtag alle verificerede mål, kernestofpunkter og relevante prøve-/produktkrav som rækker med officielle afsnit, lokal evidens og separat studiepakke-status, metode, faktisk kilde/side og mangler. Angiv ikke dokumenteret undervisning alene pga. formelsamling eller AI-supplement.
 
 - Hvis der ligger en faktisk **undervisningsbeskrivelse** i det valgte materiale, så tilføj en sektion med holdets gennemgåede forløb og match med elevens dokumenter. Hvis den ikke kunne findes, sig det uden at forveksle fravær af noter med fravær af undervisning.
 - Medtag et selvstændigt **kompetence- og metodeindeks**: faglige mål, konkrete måder at demonstrere dem på og dokumenteret elevmateriale. Et simpelt emneord er ikke nok til at konkludere, at kompetencen er dækket.
@@ -131,6 +135,9 @@ Rapporten skal tydeligt oplyse, om resultatet dækker en **udvalgt mappe** eller
 - Gør det tydeligt, hvad der er fra kilder, og hvad AI selv har formuleret.
 
 ## Formatering
+
+- Fagtilpasset: matematisk notation med korrekte brøker/indekser/eksponenter og søgbar tekst; egne kontrollerede, mærkede grafer og figurer med akser, enheder og skala hvor relevant. Andre fag: fx kildekort, forsøgsark, perspektiveringsoversigt, sprogøvelser, praktiske forløb. Kontrollér alle regneeksempler og definitionsbetingelser. Ingen opdigtede primærdata.
+- Test naturlige søgealiaser (fx isoler x, isolér x, find x). Begrund bedste kilder. Ved faktisk 07: indekser relevante stavevarianter med korrekt fil/side, ikke kun filnavnet.
 
 - A4, fornuftige margener, tydelige overskrifter, læselig størrelse og sidetal.
 - Kopiérbar/søgbar tekst (ikke bare rasterbilleder). Hvis et billede eller en scannet figur faktisk kan analyseres visuelt, så skriv **søgbare billedbeskrivelser**. Anvend evt. OCR til tekst i et billede med kvalitetskontrol. **Fuld lyd-/videotransskription er ikke standard**; skriv korte faglige resuméer og relevante hovedpointer, når mediet kan gennemgås.
