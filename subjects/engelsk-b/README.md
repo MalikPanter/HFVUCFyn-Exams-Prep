@@ -17,6 +17,10 @@ Pkt. **4.3** fremhæver forskelligt ved de to delprøver:
 
 Pkt. **4.2** beskriver skriftlig og mundtlig prøve samt ukendt prøvemateriale ved den mundtlige. **Dette er ikke en garanti for elevens læreplansår.**
 
+## V1.4 — færdig genbrugsmatrix
+
+[Engelsk B 2024](MATRIX_HF_2024.md) — 47 kontrol-ID'er. Søg særskilt efter lytteforståelse, tale, skrift, tekster, værk, kultur, emner og feedback; kontrollér holdets niveau og planår.
+
 ## V1.3 — faglig referenceramme (2024, pkt. 2.1–2.3)
 
 Kontrolleret 03.12.2026 i [læreplanen](https://uvm.dk/media/h0mpyar4/240613-engelsk-b-toaarigt-hf-august-2024.pdf), s. 1–2. Søg efter alle relevante kompetencer og ikke kun skriftlige tekster:
