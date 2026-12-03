@@ -60,7 +60,9 @@ Mark `SOURCE-VERIFIED EXAMPLE — NOT VERIFIED FOR A SPECIFIC STUDENT` if the cu
 - Virtual organization never moves or renames source materials. Creating new files, including one new index in a subject root if allowed, does not authorize modification of original files.
 - Do not modify README onboarding flow in a way that requires any particular cloud service, website or app.
 
-## V1.3.1 exam-ready workflow
+## V1.4 exam-ready workflow
+
+Consult `subjects/MATRIX_REGISTER.md` and `templates/REFERENCE_REUSE_AND_QA.md`. Reuse a matching, unchanged verified matrix after checking applicability and current official source. Preserve every selected ID in 03 with separate local-evidence and study-coverage statuses. Avoid repeated curriculum reconstruction; prioritize actual source review, new/changed inputs and unfinished high-value sources. Unknown provenance is not automatic exclusion; validate content as practice without claiming teaching evidence. Reconcile all 07 variants and missing-topic aliases in 00. Validate definitions and method conditions, and save 01 after supporting PDFs and 00 last. Report actual version, profile paths, coverage, comparable inventories and limitations.
 
 Consult `subjects/FAGKILDEREGISTER.md` for the individual subject and level before analyzing files. It contains source routes and material discovery hints for 46 catalogue subjects/groups/projects, not 46 fully verified curricula. Use the linked version-specific profiles where applicable; otherwise research the official document. Do not equate catalogue entries with current school offerings, or stx/hhx curricula with applicable HF requirements without verification.
 
