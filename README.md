@@ -7,9 +7,9 @@ Brug ChatGPT til at samle og forstå dine HF-noter. Du bestemmer selv, hvor dine
 ## 🚀 Kom i gang på 1 minut
 
 1. **Find din notemappe** – fx i Google Drive, OneDrive, Dropbox eller på din computer.
-2. **Skriv mappens navn og placering** i startprompten herunder. Fx `Historie` i `Google Drive → HF → 2 year → Historie`.
+2. **Skriv dit fag og placeringen af dine noter** i startprompten herunder. Fx `Historie` i `Google Drive → HF → 2 year → Historie`.
 3. **Kopiér prompten til ChatGPT**, og giv adgang til mappen eller de valgte filer.
-4. **Åbn `00_FIND_ALT_HER_<FAG>_....pdf`** i din fagmappe (eller download den fra chatten) og brug `Ctrl+F` til at finde det, du mangler.
+4. **Åbn `00_FIND_ALT_HER_<FAG>_....pdf`** i `AI-Generated` i din fagmappe (eller download den fra chatten) og brug `Ctrl+F` til at finde det, du mangler.
 
 💡 **Tip:** Det er nemmest, hvis alle dine noter ligger i **én samlet hovedmappe** (gerne med undermapper for hvert fag). Det er kun en anbefaling – **du behøver ikke flytte, sortere eller omdøbe noget**.
 
@@ -17,11 +17,11 @@ Brug ChatGPT til at samle og forstå dine HF-noter. Du bestemmer selv, hvor dine
 
 ### 📋 Kopiér denne startprompt
 
-**⚠️ VIGTIGT: Udfyld de to første linjer med dit eget mappenavn og placering, før du sender prompten.** Du kan også indsætte et link til mappen. En lokal mappe skal deles med ChatGPT via upload eller en understøttet adgangsmetode; en sti alene giver ikke adgang.
+**⚠️ VIGTIGT: Udfyld de to første linjer med dit fag og placeringen af dine noter, før du sender prompten.** Du kan også indsætte et link til mappen. En lokal mappe skal deles med ChatGPT via upload eller en understøttet adgangsmetode; en sti alene giver ikke adgang.
 
 ```text
-MAPPE: [Skriv navnet på din mappe – fx Historie]
-PLACERING: [Skriv hvor den ligger – fx Google Drive → HF → 2 year → Historie, eller indsæt mappelink]
+FAG: [Skriv dit fag – fx Dansk A eller Historie B]
+PLACERING: [Skriv hvor dine noter til faget ligger – fx Google Drive → HF → 2 year → Historie, eller indsæt mappelink]
 
 Jeg vil lave min personlige HF-eksamenspakke.
 
@@ -32,7 +32,7 @@ Hvis du ikke kan læse masterprompten, så sig det med det samme og bed mig inds
 
 Find kun den mappe eller de filer, jeg har angivet ovenfor, inklusive relevante undermapper. Hvis navnet eller placeringen er uklar, så spørg mig, inden du læser andre mapper. Jeg giver dig adgang via den lagringsmetode, jeg selv vælger. Du må ALDRIG redigere, flytte, omdøbe, slette eller overskrive mine originale filer.
 
-**Forbered mig til BÅDE mundtlig og skriftlig eksamen, når faget faktisk har begge prøveformer.** Gennemgå kravene for hver prøveform separat: hvad jeg skal kunne forklare højt, hvad jeg skal kunne skrive/løse, hvordan jeg øver begge dele, og hvilke af mine filer der hjælper til hvert mål. Hvis faget kun har én verificeret prøveform, så forbered kun den; opfind ikke andre. Undersøg de officielle eksamenskrav for hvert fag og niveau særskilt, især faglige mål, prøveform og bedømmelseskriterier, så du ikke bruger regler fra et andet fag eller en anden uddannelsestype. Forklar tydeligt, hvad jeg faktisk bliver bedømt på, og markér alt, du ikke kan verificere. **Arbejd i denne rækkefølge:** (1) Fastlæg officielle prøvekrav, registrér og analysér alle tilgængelige originalfiler i håndterbare batches, også billeder, figurer, lyd og video; udeluk tidligere projektgenererede PDF'er fra fagligt kildegrundlag; (2) organisér indholdet virtuelt efter fag, prøveform, emner, opgaveverber og konkrete metoder UDEN at flytte mine originaler; (3) generér supplerende letforståelige offline-PDF'er i en ny AI-Generated-undermappe; (4) lav til SIDST én stor, søgbar `00_FIND_ALT_HER_<FAG>_....pdf` for hvert fag, der viser præcis hvor emner findes i både originalfiler og nye PDF'er. Placér hovedindekset synligt øverst i fagmappen som en helt ny fil, når min lagring understøtter det, ellers giv mig filen separat til download. Du må ikke overskrive gamle indeksfiler. Lav også et selvstændigt studiekompendium, der kan bruges uden internet og uden adgang til originalfilerne. **Til relevante skriftlige fag:** Lav gerne en ekstra, statisk stave- og grammatik-PDF med sandsynlige fejlstavninger, kildekontrollerede korrekte former og forklaringer af kontekstafhængige ordvalg; se `templates/STAVE_OG_GRAMMATIKOPSLAG.md`. Den må ikke fremstilles som en komplet ordbog eller som automatisk tilladt ved alle prøver.
+**Forbered mig til BÅDE mundtlig og skriftlig eksamen, når faget faktisk har begge prøveformer.** Gennemgå kravene for hver prøveform separat: hvad jeg skal kunne forklare højt, hvad jeg skal kunne skrive/løse, hvordan jeg øver begge dele, og hvilke af mine filer der hjælper til hvert mål. Hvis faget kun har én verificeret prøveform, så forbered kun den; opfind ikke andre. Undersøg de officielle eksamenskrav for hvert fag og niveau særskilt, især faglige mål, prøveform og bedømmelseskriterier, så du ikke bruger regler fra et andet fag eller en anden uddannelsestype. Forklar tydeligt, hvad jeg faktisk bliver bedømt på, og markér alt, du ikke kan verificere. **Arbejd i denne rækkefølge:** (1) Fastlæg officielle prøvekrav, registrér og analysér alle tilgængelige originalfiler i håndterbare batches, også billeder, figurer, lyd og video; udeluk tidligere projektgenererede PDF'er fra fagligt kildegrundlag; (2) organisér indholdet virtuelt efter fag, prøveform, emner, opgaveverber og konkrete metoder UDEN at flytte mine originaler; (3) generér supplerende letforståelige offline-PDF'er i en ny AI-Generated-undermappe; (4) lav til SIDST én stor, søgbar `00_FIND_ALT_HER_<FAG>_....pdf` for hvert fag, der viser præcis hvor emner findes i både originalfiler og nye PDF'er. Placér hovedindekset som en helt ny fil direkte i fagets `AI-Generated/`-mappe (uden for den daterede versionsundermappe), når min lagring understøtter det, ellers giv mig filen separat til download. Du må ikke overskrive gamle indeksfiler. Lav også et selvstændigt studiekompendium, der kan bruges uden internet og uden adgang til originalfilerne. **Til relevante skriftlige fag:** Lav gerne en ekstra, statisk stave- og grammatik-PDF med sandsynlige fejlstavninger, kildekontrollerede korrekte former og forklaringer af kontekstafhængige ordvalg; se `templates/STAVE_OG_GRAMMATIKOPSLAG.md`. Den må ikke fremstilles som en komplet ordbog eller som automatisk tilladt ved alle prøver.
 
 **Billeder:** Identificér relevante illustrationer/diagrammer og beskriv dem med søgbare fagord, eksakt filnavn og side/figur. **Lyd/video:** Hvis du faktisk kan analysere dem, lav korte faglige resuméer og det vigtigste at forstå – ingen fuld ordret transskription som standard. Angiv verificerede tidsstempler, hvis muligt. Hvis du ikke kan åbne et medie, så skriv det og opfind ikke et resumé.
 
@@ -59,16 +59,16 @@ Alle detaljer om hver enkelt fil findes i **Filoversigt-PDF'en**. Du slipper for
 
 ## 🔎 Først og fremmest: DIN store søge-PDF
 
-**Én vigtig PDF pr. fag: `00_FIND_ALT_HER_<FAG>_....pdf`**. Den er lavet til at være den første fil, du får øje på. Den må gerne være lang — du skal bare kunne søge i den.
+**Én vigtig PDF pr. fag: `00_FIND_ALT_HER_<FAG>_....pdf`**. Den ligger direkte i fagets `AI-Generated/`-mappe, så du nemt kan finde den nyeste version. Den må gerne være lang — du skal bare kunne søge i den.
 
 Den viser **hvilket emne → hvilken fil → hvilken side, figur, slide eller videodel**, hvis det er verificeret. Den indeholder også henvisninger til de ekstra studie-PDF'er, som ChatGPT har lavet.
 
 | Hvor finder jeg PDF'erne? | Placering |
 |---|---|
-| **Hovedindeks** | Øverst i hver fagmappe, fx `Historie/00_FIND_ALT_HER_HISTORIE_....pdf` |
+| **Hovedindeks** | Direkte i `AI-Generated/`, fx `Historie/AI-Generated/00_FIND_ALT_HER_HISTORIE_....pdf` |
 | **Supplerende PDF'er** | I en ny undermappe, fx `Historie/AI-Generated/<dato-version>/` |
 
-**Hvis ChatGPT ikke kan skrive til dit lager**, får du i stedet filerne til download i chatten og kan selv lægge hovedindekset i fagmappen. Alle filer skal virke offline.
+**Hvis ChatGPT ikke kan skrive til dit lager**, får du i stedet filerne til download i chatten og kan selv lægge hovedindekset i fagets `AI-Generated/`-mappe. Alle filer skal virke offline.
 
 **Kvalitetstjek:** Før pakken kaldes færdig, skal ChatGPT tælle **alle** originalfiler, også selvstændige billeder, og sikre at samtlige filnavne findes i filoversigten. Materiale fra et andet fag må ikke forveksles med pensum i dit fag. Hvis noget mangler, skal ChatGPT oplyse det.
 
@@ -133,16 +133,16 @@ ChatGPT kan ikke nødvendigvis åbne alle filer eller lagertjenester. Det skal f
 - [Ofte stillede spørgsmål](FAQ.md)
 - [Privatliv og ophavsret](PRIVACY_AND_COPYRIGHT.md)
 
-**Status: V1.0 – opgaveorienteret, prioriteret søgning, faglig dybde, kildekvalitet, personlig feedback, eksamensøvelser og genoptagelig behandling. Begge relevante prøveformer og valgfrit større staveopslag er bevaret. V1.0 afventer ny praktisk test; tidligere pilotresultater er ikke garanti for fuld analyse.** Dette er et uafhængigt elevprojekt og ikke en officiel HF & VUC FYN-tjeneste.
+**Status: V1.1 – alle nye PDF'er placeres under `AI-Generated/`, og start-/opdateringsprompten bruger `FAG` og `PLACERING`. V1.0 indeholder opgaveorienteret, prioriteret søgning, faglig dybde, kildekvalitet, personlig feedback, eksamensøvelser og genoptagelig behandling. Begge relevante prøveformer og valgfrit større staveopslag er bevaret. V1.0 er afprøvet; V1.1's nye placering afventer test. Tidligere pilotresultater er ikke garanti for fuld analyse.** Dette er et uafhængigt elevprojekt og ikke en officiel HF & VUC FYN-tjeneste.
 
 ---
 
 ## 🔄 Har du fået nye noter? Kopiér denne opdateringsprompt
 
-Du behøver ikke starte forfra eller ændre noget i dine mapper. **Udfyld mappens navn og placering igen**, især hvis du starter en ny ChatGPT-chat.
+Du behøver ikke starte forfra eller ændre noget i dine mapper. **Udfyld dit fag og placeringen af dine noter igen**, især hvis du starter en ny ChatGPT-chat.
 
 ```text
-MAPPE: [Skriv mappens navn]
+FAG: [Skriv dit fag – fx Dansk A eller Historie B]
 PLACERING: [Skriv hvor den ligger eller indsæt mappelink]
 
 Opdatér min HF-eksamenspakke efter instruktionerne i:
@@ -152,9 +152,9 @@ Jeg har fået mere undervisningsmateriale.
 
 Gennemgå kun den angivne mappe og dens undermapper samt de filer, jeg udtrykkeligt deler. Hvis du ikke kan finde mappen, så spørg i stedet for at gætte. Sammenlign med sidste dokumenterede filoversigt, hvis du faktisk har adgang til den. Hvis du ikke kan se den tidligere oversigt, så lav en ny gennemgang og sig det tydeligt.
 
-Følg også `templates/EXAM_READY_WORKFLOW.md`: udeluk tidligere AI-output fra originalkilder, genoptag dokumenterede uafsluttede batches, kontrollér ændrede filer, forbedr opgaveorienterede opslag, kilderangering, dybde, lærerfeedback og lokale skabeloner. Kontrollér realistiske søgninger. **Sørg for, at alle verificerede prøveformer er dækket:** både mundtlig og skriftlig, når begge gælder. Opdatér separate mundtlige og skriftlige øveafsnit, kildehenvisninger og eksamensoversigt; ellers markér manglende dækning. Find nye emner fra dokumenter, billeder, lyd og video (hvis du faktisk kan gennemgå dem). Opdatér også et eventuelt stave- og grammatikopslag for relevante skriftlige fag med nye, kildekontrollerede ord og sandsynlige fejlstavninger, når det giver mening. Organisér først referencerne virtuelt; generér derefter nye supplerende studie-PDF'er; opret til SIDST en ny `00_FIND_ALT_HER_<FAG>_....pdf` pr. fag, så også de nye PDF'er indgår i søgeindekset. Placer hovedindekset synligt i fagmappen, hvis du kan oprette nye filer dér uden at ændre andre. Ingen fuld video-/lydtransskription som standard; lav kort fagligt resumé. Kontroller de gældende fagspecifikke prøve- og bedømmelseskriterier; gæt aldrig på censorernes fokus. Skriv kort og nemt på fagets undervisningssprog, men behold fagligt korrekte begreber og forklar dem.
+Følg også `templates/EXAM_READY_WORKFLOW.md`: udeluk tidligere AI-output fra originalkilder, genoptag dokumenterede uafsluttede batches, kontrollér ændrede filer, forbedr opgaveorienterede opslag, kilderangering, dybde, lærerfeedback og lokale skabeloner. Kontrollér realistiske søgninger. **Sørg for, at alle verificerede prøveformer er dækket:** både mundtlig og skriftlig, når begge gælder. Opdatér separate mundtlige og skriftlige øveafsnit, kildehenvisninger og eksamensoversigt; ellers markér manglende dækning. Find nye emner fra dokumenter, billeder, lyd og video (hvis du faktisk kan gennemgå dem). Opdatér også et eventuelt stave- og grammatikopslag for relevante skriftlige fag med nye, kildekontrollerede ord og sandsynlige fejlstavninger, når det giver mening. Organisér først referencerne virtuelt; generér derefter nye supplerende studie-PDF'er; opret til SIDST en ny `00_FIND_ALT_HER_<FAG>_....pdf` pr. fag, så også de nye PDF'er indgår i søgeindekset. Placér det nye hovedindeks direkte i fagets `AI-Generated/`-mappe, uden for versionsundermappen, hvis du kan oprette nye filer dér uden at ændre andre. Ingen fuld video-/lydtransskription som standard; lav kort fagligt resumé. Kontroller de gældende fagspecifikke prøve- og bedømmelseskriterier; gæt aldrig på censorernes fokus. Skriv kort og nemt på fagets undervisningssprog, men behold fagligt korrekte begreber og forklar dem.
 
-Lav kun NYE, søgbare, offline PDF-filer: det primære indeks i fagmappen som ny fil og de andre i ny `AI-Generated`-undermappe, når lagringen understøtter det; ellers til download her i chatten. Du må ALDRIG redigere, flytte, slette, omdøbe eller overskrive mine originale filer eller mine tidligere PDF'er.
+Lav kun NYE, søgbare, offline PDF-filer: det primære indeks direkte i `AI-Generated/` som ny fil og de andre i en ny dateret `AI-Generated/<kørsel>/`-undermappe, når lagringen understøtter det; ellers til download her i chatten. Du må ALDRIG redigere, flytte, slette, omdøbe eller overskrive mine originale filer eller mine tidligere PDF'er.
 
 **Afslut altid med en komplet, letlæselig slutrapport i chatten:** Hvad er nyt siden sidst, hvilke filer er fundet/læst/delvist læst/ikke læst, hvad er organiseret og lavet, præcis hvilke nye PDF'er er oprettet og hvor, hvad kunne du ikke gøre, og hvilke filer skal jeg downloade? Oplys tydeligt, hvis du ikke kan sammenligne med den tidligere version. Ingen ændringer i originale eller tidligere genererede filer.
 ```
