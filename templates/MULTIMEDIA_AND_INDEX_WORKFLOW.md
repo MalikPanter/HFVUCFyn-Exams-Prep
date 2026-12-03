@@ -59,9 +59,9 @@ Brug opgavematrix, kildetype/reliabilitet, faktisk lærerfeedback og kildebelagt
 
 Giv korte opgaveorienterede opslag, almindelige spørgsmål og 1–3 bedste verificerede kilder først; bevar fulde referencer og rå træf separat. Se den obligatoriske V1.0-standard.
 1. Lav `00_FIND_ALT_HER_<FAG>_<DATO-OG-VERSION>.pdf` med **samtlige verificerede originalkilder og de nye PDF'er**.
-2. Placér den **direkte øverst i elevens eksisterende fagmappe**, når det er muligt at **oprette en ny fil uden at ændre andre filer**, fx `HF/2 year/Historie/00_FIND_ALT_HER_HISTORIE_2026-11-16_01.pdf`.
+2. Placér den **direkte i fagets `AI-Generated/`-mappe, uden for versionsundermappen**, når det er muligt at **oprette en ny fil uden at ændre andre filer**, fx `HF/2 year/Historie/AI-Generated/00_FIND_ALT_HER_HISTORIE_2026-11-16_01.pdf`.
 3. Hvis elevens filer ikke ligger opdelt i fagmapper, eller der kun er direkte uploads: lav én tydeligt mærket **fagvis pakke** (en ny fag-undermappe i det autoriserede outputområde, ikke en ændring af originalernes placering), eller aflever den klart navngivne PDF i samtalen med instruktion om manuel placering.
-4. Andre PDF'er bliver i `AI-Generated/<kørsel>/` — **ikke i samme øverste mappe** som hovedindekset. Aldrig automatisk overskrivning, sletning, flytning af ældre PDF'er eller originalfiler.
+4. Andre PDF'er bliver i `AI-Generated/<kørsel>/` — alle nye PDF'er er under `AI-Generated/`, men kun hovedindekset ligger direkte i den. Ingen nye PDF'er i fagmappens rod. Aldrig automatisk overskrivning, sletning, flytning af ældre PDF'er eller originalfiler.
 5. Ved gentagne kørsler: en **ny dato/version**, så eleven kan vælge nyeste indeks. Forklar eksplicit, hvordan nyeste identificeres, hvis gamle indexfiler også ligger samme sted.
 
 Dette løser nødvendigheden af først at lave de øvrige PDF'er og **derefter** få dem med i indekset.
@@ -96,7 +96,7 @@ Dette løser nødvendigheden af først at lave de øvrige PDF'er og **derefter**
 - [ ] Mindst 10 realistiske søgninger (eller alle relevante hvis færre) afprøvet med verificeret første opslag. Rapportér teknisk test separat fra målt menneskelig brugertest.
 - [ ] Kildeinventar udelukker tidligere projektoutput, som registreres separat. Reelle analyseintervaller og resterende arbejde er angivet.
 
-- [ ] Én separat **00_FIND_ALT_HER** PDF per fag, nem at finde.
+- [ ] Én ny **00_FIND_ALT_HER** PDF per fag pr. kørsel, direkte i `AI-Generated/`, med unik dato/version.
 - [ ] En elev kan søge `drivhuseffekten`, `CO₂` og et alternativt fagudtryk med `Ctrl+F`.
 - [ ] Søgning viser verificeret **filnavn + mappe + præcist sted**, også for billeder, lyd og video.
 - [ ] Alle andre faktisk genererede PDF'er har en post i indeks-PDF'en og et korrekt sidetal eller afsnit.
