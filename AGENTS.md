@@ -60,7 +60,9 @@ Mark `SOURCE-VERIFIED EXAMPLE — NOT VERIFIED FOR A SPECIFIC STUDENT` if the cu
 - Virtual organization never moves or renames source materials. Creating new files, including one new index in a subject root if allowed, does not authorize modification of original files.
 - Do not modify README onboarding flow in a way that requires any particular cloud service, website or app.
 
-## V1.1 exam-ready workflow
+## V1.2 exam-ready workflow
+
+Prioritize broad source triage followed by deep review of official requirements, teacher resources and academic materials, primary evidence, student work/feedback and remaining sources. Do not equate short-file throughput with coverage. Track unreviewed high-value sources. Preserve all important sub-concepts and substantive source passages, allow the compendium to expand, and create source-grounded cross-text or method connections. Use the reusable Danish spelling seed at `subjects/dansk-a/STAVEGRUNDLAG.md` without treating it as comprehensive. Check math and other subjects by actual level and individual exam-part restrictions.
 
 Student start/update fields are `FAG` (subject, optionally level) and `PLACERING` (authorized folder path or link); the subject need not equal the folder name. Accept legacy `MAPPE` as a folder label.
 
