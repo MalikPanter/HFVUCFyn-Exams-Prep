@@ -65,6 +65,18 @@ Brug et **syntetisk** datasæt, der indeholder en billedfil med relevant naturfa
 - [ ] Eleven kan forstå en kompleks forklaring uden at kende emnet i forvejen.
 - [ ] Det faglige indhold er ikke blevet så forenklet, at det er forkert eller misvisende.
 
+## Test 3d — Stave- og grammatikopslag (valgfrit)
+
+- [ ] Kun relevante **skriftlige** fag får ekstra PDF, hvis eleven har brug for den.
+- [ ] `Ctrl+F` finder mindst to faktisk skrevne fejlvarianter (fx `selvføgelig`, `diskution`) og peger på en korrekt stavning.
+- [ ] Hver angivet korrekt stavning er **kontrolleret** i en retskrivningskilde med kildeangivelse; det er ikke nok at AI gætter ordet.
+- [ ] Kontekstpar fx `ligger/lægger`, `nogen/nogle` er ikke mærket som fejlstavning uden sætning.
+- [ ] Et almindeligt ord, som også kunne være en fejlstavning af et andet, giver ikke ukritisk én rettelse.
+- [ ] Ordliste og bøjningsformer er **ikke** massegenudgivet fra et ophavsretligt beskyttet kommercielt/officielt opslagsværk.
+- [ ] Indholdet er en **statisk lokal søge-PDF**, og eleven får at vide, hvad der er tilladt i det pågældende fags konkrete prøve.
+- [ ] Stave-PDF'en oprettes i `AI-Generated/<kørsel>/` **før** hovedindekset, der inkluderer faktisk filnavn og sidehenvisning.
+- [ ] Ikke gennemførte eller teknisk umulige staveopslag er synligt mærket i slutrapporten.
+
 ## Test 3c — Slutrapport til eleven (obligatorisk)
 
 - [ ] ChatGPT giver en **samlet slutrapport til allersidst**, også når processen kun kunne færdiggøres delvist.
