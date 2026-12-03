@@ -10,7 +10,7 @@ Der skal ikke installeres en projekt-app. For at have materialet offline bør du
 
 ## Hvor ligger den vigtigste PDF?
 
-Se efter en **helt ny** fil, der begynder med `00_FIND_ALT_HER_<FAG>_`, øverst i fagmappen, hvis ChatGPT har fået adgang til at oprette den dér. Den er et søgbart indeks over både dine originalfiler og de nye AI-genererede PDF'er. **Alle andre nye PDF'er** ligger i en separat `AI-Generated/<version>/`-undermappe. Hvis ChatGPT ikke kan gemme direkte i din valgte tjeneste, bliver PDF'erne leveret til download i chatten, og du lægger selv hovedindekset i fagmappen.
+Se efter en **helt ny** fil, der begynder med `00_FIND_ALT_HER_<FAG>_`, direkte i fagets `AI-Generated/`-mappe (ikke i versionsundermappen), hvis ChatGPT har fået adgang til at oprette den dér. Den er et søgbart indeks over både dine originalfiler og de nye AI-genererede PDF'er. **Alle andre nye PDF'er** ligger i en separat `AI-Generated/<version>/`-undermappe. Hvis ChatGPT ikke kan gemme direkte i din valgte tjeneste, bliver PDF'erne leveret til download i chatten, og du lægger selv hovedindekset i fagets `AI-Generated/`-mappe.
 
 ## Kan der også søges efter indhold i billeder, lyd og video?
 
