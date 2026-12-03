@@ -1,4 +1,6 @@
-# Fagreference og dækningskontrol — obligatorisk V1.3
+# Fagreference og dækningskontrol — obligatorisk V1.4
+
+**V1.4 genbrug først:** Læs [MATRIX_REGISTER](../subjects/MATRIX_REGISTER.md) og [REFERENCE_REUSE_AND_QA](REFERENCE_REUSE_AND_QA.md). Ved bekræftet præcis match og uændret officiel læreplan kan den kildekontrollerede matrix anvendes som allerede undersøgt reference, med aktuel plan-/regelkontrol og opslag i original ved ændring/tvivl. Undgå gentagen fuld genopbygning. Bevar alle valgte ID'er; suppler lokale/ændrede krav. Hvis match mangler, følg nedenstående fulde researchworkflow.
 
 Formål: undgå at AI alene bestemmer fagets indhold ud fra de ord eller dokumenter, der tilfældigvis ligger i elevens mappe. Byg en **uafhængig faglig referenceramme** før filernes faglige analyse. Ingen yderligere obligatorisk PDF; brug den eksisterende 03, 05, 06 og 00.
 
@@ -40,6 +42,8 @@ En formelsamling kan dokumentere formelstof, ikke at eleven har gennemført unde
 - Brug særskilte formater hvor relevante: matematikformler/grafer, forsøgsark, kildekort, perspektiveringsoversigter, sprogøvelser, praktiske øveplaner, kodeeksempler. Ikke alle fag har både skriftlig og mundtlig prøve; følg de dokumenterede former.
 
 ## 5. Dækningsport før aflevering
+
+Afstem alle ID'er i den valgte matrix mod 03, ikke blot grupper af mål. Rapportér forventede, medtagne og manglende ID'er og separate statusser. Ved betinget årgang: rapportér betingede rækker særskilt. Kontroller at 00 har konkrete søgenøgler til mangler og til alle faktiske supplerende emner.
 - Sammenlign referencematricen med den faktisk læste læreplan igen: ingen udeladte mål/kernestofpunkter; uklart niveau/år markeres.
 - Test mindst én relevant praktisk opgave pr. centralt emneområde eller angiv, hvorfor det ikke kunne testes. Brug uafhængig faglig kontrol af eksempler. Test flere realistiske søgealiaser; manglende søgetræf repareres.
 - Rapportér separate optællinger for verificerede referencerækker, lokalt dokumenterede/delvist dokumenterede/ikke fundne/ikke vurderede, og dækkede/delvise/manglende forklaringer i pakken. Ikke sammenbland faglig dækning med filanalyseprocent.
