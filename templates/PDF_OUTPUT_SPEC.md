@@ -2,6 +2,8 @@
 
 **Dette er et internt designgrundlag. Alle slutprodukter til eleven skal være PDF-filer.** Det **store søgeindeks per fag er det primære produkt**. Læs også [MULTIMEDIA_AND_INDEX_WORKFLOW.md](MULTIMEDIA_AND_INDEX_WORKFLOW.md), som fastlægger rækkefølge, placering og håndtering af billeder, lyd og video.
 
+Læs også [EXAM_READY_WORKFLOW.md](EXAM_READY_WORKFLOW.md), den obligatoriske V1.0-standard for kildeprioritering, dyb analyse, opgaveorienterede opslag og genoptagelse.
+
 ## Grundprincipper
 
 - **Ingen obligatorisk app, registrering, download af værktøj, JSON, DOCX, HTML eller indeksdatabase.**
@@ -20,6 +22,7 @@
 
 - **Placering:** Direkte øverst i elevens eksisterende fagmappe som en helt ny fil (hvis oprettelse i den valgte lagring er mulig), **ikke blandet med de supplerende PDF'er**. Hvis der ikke er fagmapper, brug en ny fagopdelt outputmappe uden at ændre originalerne. Hvis skrivning ikke er mulig, levér index-PDF'en **særskilt i samtalen** til manuel placering.
 - **Omfang:** Alle faktisk gennemgåede originale dokumenter, **selvstændige JPG/JPEG/PNG/WEBP-billedfiler**, indlejrede figurer, præsentationer, tilgængelige audio/video + alle nye AI-genererede PDF'er. **Alle fundne originale filer skal med i filoversigten, uanset om indholdet kunne analyseres.** Angiv utilgængelige/ikke-gennemgåede filer som begrænsninger; intet må gemmes bag en falsk påstand om fuldstændighed.
+- **Opgaveorienteret opslag:** Faktiske søgestrenge med almindelige elevspørgsmål, opgaveverber og fagord; kort direkte svar/metode; 1–3 bedste verificerede kilder med begrundet rang og præcis placering, derefter øvrige referencer. Rå teksttræf i separat register. Søgning er eksakt tekst, ikke semantisk.
 - **Indhold:** En kort startside med `SÅDAN SØGER DU`, indholdsfortegnelse, **alfabetisk emneindeks**, tematisk emneoversigt, oversigt over kildetyper og henvisninger til AI-PDF'er.
 - **Hver reference:** Emne og synonymer, **kort beskrivelse af indholdet**, præcis **oprindelig filnavn**, sti/undermappe, kildeformat og verificeret **side/slide/figur/billede/afsnit/tidsstempel**. For AI-genereret PDF: faktisk filnavn og verificeret side.
 - **Billedsøgning:** Når et billede/diagram faktisk er visuelt gennemgået, omsæt det til en kort, søgbar tekstlig beskrivelse; gerne en kort billedbeskrivelse og filnavn, eventuelt lovligt genbrugbart miniaturebillede, hvis teknisk muligt. Et fotografi/figur skal kunne findes ved det faglige emne, **selv om billedfilen ikke indeholder tekst**.
@@ -39,6 +42,7 @@
 ### `01_START_HER_ÅÅÅÅ-MM-DD.pdf`
 
 - Fag, niveau, type (toårigt hf/hf-enkeltfag), dato og kildegrundlag.
+- Generér 01 sidst blandt de supplerende PDF'er. Hovedindekset kan stå som planlagt, endnu ikke verificeret; slutrapporten viser den faktiske status.
 - **Kort produktions-/slutstatus** til offline læsning: faktisk analyserede/delvist analyserede/ikke læste filer, oversigt over faktisk oprettede PDF'er med filnavne og placering, begrænsninger, nye versioner og næste trin. Dette skal stemme med den **obligatoriske slutrapport i ChatGPT**, ikke erstatte den.
 - Dækning af tilgængelige originalfiler: fundet/læst/delvist/ikke læst.
 - Indholdsfortegnelse for PDF-pakken, læseforslag, begrænsninger.
@@ -54,6 +58,8 @@
 | Oprindeligt filnavn | Placering (hvis kendt) | Format | Læst status | Centrale emner | Fejl/usikkerheder |
 |---|---|---|---|---|---|
 
+Medtag kildetype, faktisk gennemgåede sider/intervaller, metode (tekstmatch vs. indholdsanalyse), dubletstatus og genoptagelsesliste. Registrér tidligere projektoutput separat og aldrig som uafhængige originalkilder.
+
 Rapporten skal tydeligt oplyse, om resultatet dækker en **udvalgt mappe** eller hele den ønskede samling. Enhver begrænsning skal fremgå.
 
 ### `03_LAEREPLANSDAEKNING_ÅÅÅÅ-MM-DD.pdf`
@@ -67,7 +73,7 @@ Rapporten skal tydeligt oplyse, om resultatet dækker en **udvalgt mappe** eller
 
 ### `04_REPETITIONSNOTER_ÅÅÅÅ-MM-DD.pdf`
 
-- Korte og fagligt præcise forklaringer med selvstændigt skrevne eksempler.
+- Korte og fagligt præcise forklaringer med selvstændigt skrevne eksempler. Medtag verificeret lærerfeedback med fil/side, tydeligt adskilt fra verificerede fejl og AI-forslag, samt målrettede øvelser med løsninger.
 - Medtag fagligt nyttige resuméer fra **faktisk analyserede** video- og lydoptagelser, og forklar indholdet på elevens niveau. Medtag ikke ordret transskription som standard. Brug tydelig kildehenvisning og status, hvis mediet kun er delvist gennemgået.
 - Marker `AI-genereret opsummering` og skeln fra verificerede originalkilder.
 - Hvis relevant: formler, definitioner, eksempler, almindelige misforståelser og henvisninger.
@@ -81,7 +87,7 @@ Rapporten skal tydeligt oplyse, om resultatet dækker en **udvalgt mappe** eller
 - **Hvad bliver du bedømt på?** Forklar punkt 2.1 og 4.3 i den gældende læreplan i elevsprog og henvis til officielt dokument og præcist punkt. Skeln mellem bedømmelseskriterier og generelle tips.
 - Forklar **hvad eleven kan gøre i praksis** for at demonstrere kriterierne, men mærk AI-eksempler som vejledende, ikke som autentiske prøveopgaver.
 - Særligt ved faggrupper skal interne, eksterne og enkeltfaglige prøver holdes adskilt; ved sprogfag skal mundtlige og skriftlige kriterier holdes adskilt; ved praktiske fag medtages begge præstationsformer.
-- Aktuelt verificerede prøveformer, regler, officielle referencer og gyldighed.
+- Aktuelt verificerede prøveformer, regler, officielle referencer og gyldighed. Medtag relevante autentiske tidligere prøveopgaver/evalueringer og lokale skabeloners konkrete vejledning, hvis tilgængelig; skeln mellem krav, råd og AI-eksempler, og undgå at forudsige kommende opgaver.
 - Separat afsnit: `Skal bekræftes med skolen`, hvis noget er uklart.
 - **Ingen** generalisering om, at PDF'er altid må anvendes under prøven.
 
@@ -91,6 +97,7 @@ Rapporten skal tydeligt oplyse, om resultatet dækker en **udvalgt mappe** eller
 - Sørg for, at hovedindekset kan finde disse øveafsnit med søgeordene `mundtlig` og `skriftlig` og nøjagtige sidehenvisninger.
 
 - **Vægt fagets dokumenterede kompetencer og bedømmelseskriterier**, ikke bare en generisk emneliste; medtag praktiske metoder, tekstanalyse, kilder, regnebegrundelser eller forsøgsdata efter faget.
+- For centrale emner: grundniveau, anvendelse og fordybelse, med gennemarbejdet eksempel og begrundede forbindelser mellem verificerede værker, metoder, figurer og data. Bevar relevante lokale instruktioner, men mærk deres kilde og status.
 - Ét selvstændigt søgbart hæfte med korte, selvstændigt formulerede forklaringer af de emner, som reelt kunne udledes af elevens dokumenter og verificerede læreplanskrav.
 - Skal fungere som **offline repetition uden adgang til originalfilerne**. Medtag nødvendige forklaringer, definitioner, regneeksempler og tydeligt mærkede supplerende noter.
 - Skal tydeligt vise dokumenteret/ikke dokumenteret indhold og må ikke foregive at være en komplet gengivelse af enhver originalfil.
@@ -128,7 +135,7 @@ Rapporten skal tydeligt oplyse, om resultatet dækker en **udvalgt mappe** eller
 - Dansk og korrekte danske tegn. For fag med anden undervisningssprog: bevar relevante fagtermer.
 - Tydelige henvisninger og statusmarkeringer; farve alene må ikke bære betydningen. Undgå meget tætte sider med kun små filnavne: brug læsbar skrift og tydelige emneoverskrifter, selv ved store indeks.
 - Klikbare PDF-bogmærker eller indholdsfortegnelse, hvis værktøjet understøtter det.
-- Tjek PDF'en ved at åbne den og søge efter mindst tre emner samt prøve at læse den uden netadgang.
+- Tjek PDF'erne ved at åbne dem og afprøve mindst 10 realistiske søgninger (eller alle relevante hvis færre) på tværs af opgaveverber, fagord, kilde, medier og prøveformer. Kontrollér første anbefalede kilde mod konkret indhold, og om PDF'en faktisk kan læses lokalt uden net. Rapportér ikke en målt menneskelig opslagstid uden brugertest.
 
 ## Versionering uden at ændre originaler
 
