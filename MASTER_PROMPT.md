@@ -95,6 +95,20 @@ Lav materialet til en almindelig HF-elev, som skal kunne **forstå og finde noge
 - **Faglig præcision:** Forenkling må aldrig skabe fejlagtige forklaringer, opfundne fakta eller skjule forbehold. Beskriv begrænsninger og usikkerhed i almindeligt sprog.
 - **Enkelt layout:** Stor nok skrift, korte tekstblokke, tydelig navigation, sidetal og et søgbart tekstlag. Sørg for, at PDF'erne også er praktiske på en almindelig laptop uden internet.
 
+### E2. OBLIGATORISK: Forbered til BÅDE mundtlig og skriftlig eksamen, når begge prøveformer gælder
+
+**Én eksamenspakke pr. fag skal være brugbar til både mundtlig og skriftlig prøve, hvis den gældende læreplan faktisk indeholder begge.** Prioritér ikke kun én prøveform, blot fordi elevens noter mest er afleveringer, eller fordi et vedlagt eksempel viser én prøveform. Det samme gælder separate praktiske eller interne/eksterne prøver. Hvis faget kun har én prøveform, forbered **kun den verificerede form**; opfind ikke en ekstra eksamen.
+
+**Kontrollér hver prøveform separat** i gældende læreplan, bedømmelseskriterier og officiel hjælpemiddeloversigt. Når læreplansår eller prøveform ikke kan bekræftes, vis tydeligt, hvad der er uafklaret, og lav ikke falske detaljer.
+
+**Mundtlig forberedelse** (når relevant): giv eleven kortfattede, offline-læsbare oversigter over fagord, kilde- og materialenedslag, mulige faglige spørgsmål **mærket som AI-øvelsesspørgsmål, ikke faktiske eksamensspørgsmål**, forslag til disposition, hvordan man forklarer metode og dokumenterer pointer, faglige perspektiver og typiske typer af opfølgende spørgsmål **uden at påstå at kende censorens spørgsmål**. For hvert vigtigt emne: `Hvad skal jeg kunne forklare højt?` og præcis originalfil/side, hvor det kan øves.
+
+**Skriftlig forberedelse** (når relevant): giv eleven oversigter over prøvegenrer/opgavetyper og de dokumenterede krav, fremgangsmåder trin for trin, strukturer, faglige modeller/udregninger, dokumentation, kontrol- og korrekturlister, og relevante **AI-skabte** korte øvelser. For hvert vigtigt emne: `Hvad skal jeg kunne skrive eller beregne?` og præcis originalfil/side. Valgfri stave- og grammatik-PDF er **et supplement**, ikke en erstatning for skriftlig eksamensforberedelse.
+
+**Sæt tydelige overskrifter `MUNDTLIG` og `SKRIFTLIG`** i `05_EKSAMENSOVERSIGT` og relevante sektioner af repetitionsnoter og offline-kompendium. I **hovedindekset** skal faglige emner også kunne findes på søgetermer som `mundtlig`, `skriftlig`, `analyse`, `disposition`, `metode`, `argumentation` osv., men mærk kun de prøveformer, der faktisk er relevante for emnet. Angiv med konkrete henvisninger, hvilket materiale hjælper til hvilke eksamenskompetencer.
+
+**Slutkontrol:** Før du kalder pakken færdig, kontrollér at *samtlige verificerede prøveformer* har mindst én brugbar offline-forklaring, kildehenvisning og øvevejledning; ellers markér pakken `DELVIST FÆRDIG` og forklar, hvad der mangler.
+
 ### F. Generér kun nye PDF-filer
 
 Lav følgende selvstændige **søgbare, offline-læsbare PDF'er**. Brug klare titler, indholdsfortegnelse, sidetal og korte kildehenvisninger. Sørg for, at vigtige oplysninger også står som almindelig tekst i PDF'en, så Ctrl+F fungerer uden netforbindelse.
@@ -104,8 +118,8 @@ Lav følgende selvstændige **søgbare, offline-læsbare PDF'er**. Brug klare ti
 - `02_FILOVERSIGT_[dato].pdf`: Hver tilgængelig kildefil, dens indhold, placering, gennemgangsstatus og præcise begrænsninger.
 - `03_LAEREPLANSDAEKNING_[dato].pdf`: Dokumenterede faglige mål, centrale kompetencer og metoder. Hvis en faktisk undervisningsbeskrivelse er tilgængelig, sammenhold dens gennemgåede forløb med elevens fundne filer, så mulige huller bliver konkrete og kildebelagte.
 - `04_REPETITIONSNOTER_[dato].pdf`: Koncise, originale forklaringer og **fagspecifikke metoder** til de emner, hvor supplerende noter faktisk hjælper. Markér AI-skrevne forklaringer og kildegrundlag.
-- `05_EKSAMENSOVERSIGT_[dato].pdf`: **Fag- og prøvespecifik** prøveform, officielle faglige mål og bedømmelseskriterier i let elevsprog (\"Hvad bliver jeg bedømt på?\"), konkrete tydeligt mærkede eksempler og relevante hjælpemiddelregler **kun når verificeret**; ellers tydelig tjekliste til skolen.
-- `06_OFFLINE_STUDIEKOMPENDIUM_[dato].pdf`: En samlet, selvstændig og søgbar PDF med korte originale forklaringer af de emner, der faktisk er behandlet i materialet, samt de supplerende emner der tydeligt er markeret. Indholdet skal kunne bruges til repetition **uden at åbne de oprindelige filer eller internettet**. Henvis stadig til kilder. Kopiér ikke ophavsretligt beskyttede lærebøger i større omfang.
+- `05_EKSAMENSOVERSIGT_[dato].pdf`: **Fag- og prøvespecifik** prøveform, officielle faglige mål og bedømmelseskriterier i let elevsprog (\"Hvad bliver jeg bedømt på?\"), konkrete tydeligt mærkede eksempler og relevante hjælpemiddelregler **kun når verificeret**; ellers tydelig tjekliste til skolen. Medtag **adskilte sektioner for MUNDTLIG og SKRIFTLIG**, når begge findes, med hver deres mål, bedømmelse, øvemetoder og tilladte hjælpemidler.
+- `06_OFFLINE_STUDIEKOMPENDIUM_[dato].pdf`: En samlet, selvstændig og søgbar PDF, der aktivt understøtter **alle verificerede prøveformer** med henholdsvis `Sådan forklarer du emnet mundtligt` og/eller `Sådan løser/skriver du det i en skriftlig prøve`, hvor relevant, med korte originale forklaringer af de emner, der faktisk er behandlet i materialet, samt de supplerende emner der tydeligt er markeret. Indholdet skal kunne bruges til repetition **uden at åbne de oprindelige filer eller internettet**. Henvis stadig til kilder. Kopiér ikke ophavsretligt beskyttede lærebøger i større omfang.
 - `07_STAVE_OG_GRAMMATIKOPSLAG_<FAG>_<DATO-OG-VERSION>.pdf` — **VALGFRI** ved skriftlige prøver, hvor stavning/grammatik er relevant, især Dansk A. Et søgbart offline-opslag med relevante **sandsynlige fejlstavninger → kontrolleret korrekt ord**, plus en separat grammatiksektion med ord, hvor svaret afhænger af sætningen. Generér kun hvis relevant for faget og ønsket/nyttigt for eleven; følg `templates/STAVE_OG_GRAMMATIKOPSLAG.md`. Det må ikke fremstilles som en komplet ordbog eller som 'alle mulige stavefejl'. Placér i den nye AI-Generated-undermappe **før** hovedindekset bygges, så både ord og den nye fil kan findes fra hovedindekset. Korrekt stavning skal kildekontrolleres, og intet beskyttet ordbogsmateriale må massegenudgives.
 
 Hvis et dokument ikke kan laves forsvarligt, opret i stedet en kort PDF, der forklarer hvorfor, og hvad der mangler. Opret ikke en tom rapport, der ser færdig ud. Du må opdele store dokumenter i mindre PDF'er, men behold et dækkende hovedindeks. **Ingen JSON-, HTML-, DOCX- eller andre obligatoriske elev-outputfiler.**
@@ -150,4 +164,4 @@ Begynd med at kontrollere, hvilke af de nødvendige kilder og elevfiler du fakti
 
 ---
 
-**Projektversion:** 0.8 · 2026-12-03. Se også [PDF-specifikation](templates/PDF_OUTPUT_SPEC.md) og [privacy og copyright](PRIVACY_AND_COPYRIGHT.md).
+**Projektversion:** 0.9 · 2026-12-03. Se også [PDF-specifikation](templates/PDF_OUTPUT_SPEC.md) og [privacy og copyright](PRIVACY_AND_COPYRIGHT.md).
