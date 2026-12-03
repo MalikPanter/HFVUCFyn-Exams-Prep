@@ -6,6 +6,8 @@ Her samles **offentligt delbare** faglige indgange: kontrollerede kilder, vejled
 
 ## Sådan bruges fagoversigten
 
+**V1.3:** Læs [FAGFOKUS_OG_MATERIALE](FAGFOKUS_OG_MATERIALE.md) for søgestøtte i alle katalogets fag og [SUBJECT_REFERENCE_WORKFLOW](../templates/SUBJECT_REFERENCE_WORKFLOW.md) for obligatorisk faglig dækningsmatrix. Den brede oversigt er ikke en officiel liste over kerneemner i alle fag/niveauer; kontrollér altid den konkrete læreplan.
+
 1. Find fag og niveau.
 2. Kontrollér, om fagets krav gælder **toårigt hf** eller **hf-enkeltfag**. Læreplanerne er ikke nødvendigvis ens.
 3. Kontrollér læreplansår og den konkrete eksamenstermin.
