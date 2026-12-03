@@ -15,7 +15,7 @@ En elev kan søge på en **fejlstavning, vedkommende selv kunne komme til at skr
 
 ## Format og placering
 
-Generér efter `01_START_HER` osv. og før hovedindekset:
+Generér før `01_START_HER` (som laves sidst blandt supplerende PDF'er) og før hovedindekset:
 
 `07_STAVE_OG_GRAMMATIKOPSLAG_<FAG>_<DATO-VERSION>.pdf`
 
@@ -40,6 +40,10 @@ KILDE: [konkret verificeret ordbogsreference]
 ```
 
 **Brug ikke fejlstavninger som "korrekte"**, og marker eventuelle ord som skifter korrekt stavning efter kontekst.
+
+## Genbrug eksisterende, kildeangivet grundlag (V1.2)
+
+Læs [Dansk A — genbrugeligt stavegrundlag](../subjects/dansk-a/STAVEGRUNDLAG.md). Brug de kontrollerede opslagsformer med deres faktiske kilder og dato; de plausible søgevarianter er selvstændigt konstruerede og ikke en påstand om hyppighed. Kontrollér normtvivl i Retskrivningsordbogen; DDO er ikke i sig selv normgivende. Udvid i batches med kontrollerede former og dokumenterede fejl fra elevens materiale. Ingen private fejl i det offentlige repo. Et lille brugbart, verificeret grundlag må ikke udelades alene fordi det fulde pilotmål ikke nås; mærk omfang og restarbejde. Hvis grundlaget ikke kan læses, påstå ikke at have brugt det.
 
 ## Sådan udvælges stavevarianter
 
