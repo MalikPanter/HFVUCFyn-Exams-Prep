@@ -6,6 +6,10 @@
 - [Ministeriets oversigt med relevante læreplansår og vejledning](https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/fag-og-laereplaner/hf-laereplaner/)
 - [Regler for hjælpemidler](../../exam-guidelines/README.md)
 
+## V1.3 — materialetjek
+
+Brug den gældende årgangs officielle mål og kernestof som grundlag. Søg særskilt efter litterære, sproglige og mediemæssige forløb, konkrete værker og forfattere, analyseark, genrevejledninger, grammatik, reklamer/film, skriftlige besvarelser og lærerfeedback (også screenshots). Verificér eventuelle kanonkrav og lokale læselister; antag ikke, at 2026-planen gælder tidligere hold. For hvert dokumenteret værk: genre, periode, tema, centrale tekstnedslag, faglig metode og relevante sammenligninger. For skriftlige opgavetyper: faktisk genreforventning, trin, belæg og korrektur; for mundtlig: faglig præsentation og samtale om materialet. Se [fagreference-workflow](../../templates/SUBJECT_REFERENCE_WORKFLOW.md).
+
 ## Hvad bedømmes i denne læreplan?
 
 I pkt. **4.3** vurderes præstationen i forhold til de faglige mål i pkt. **2.1**.
