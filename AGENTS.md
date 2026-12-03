@@ -60,6 +60,10 @@ Mark `SOURCE-VERIFIED EXAMPLE — NOT VERIFIED FOR A SPECIFIC STUDENT` if the cu
 - Virtual organization never moves or renames source materials. Creating new files, including one new index in a subject root if allowed, does not authorize modification of original files.
 - Do not modify README onboarding flow in a way that requires any particular cloud service, website or app.
 
+## V1.0 exam-ready workflow
+
+Follow `templates/EXAM_READY_WORKFLOW.md`: verify all actual exam modes and curriculum requirements before prioritizing knowledge; research lawful previous exam examples, evaluations and subject guidance without accessing restricted materials. Build task-oriented exact-text lookup with a short method and 1–3 ranked reliable source passages; separate raw matches. Preserve teacher-provided templates, distinguish actual feedback from AI suggestions, and provide basic/application/deeper explanations and verified cross-topic connections. Process in documented batches, exclude prior project-generated PDFs from original counts and evidence, preserve restart information, and test at least 10 realistic search strings (or all relevant if fewer). Do not claim full analysis for text extraction or timed usability without a real test. Larger optional spelling reference has a documented practical target, not a guarantee or licensing exception.
+
 ## Definition of done
 
 A profile is **complete for a specific curriculum version**, not necessarily every possible cohort, only when official 2.1/4.2/4.3 (or equivalent) have been independently checked and cited, exceptions documented, and all exam components distinguished.
