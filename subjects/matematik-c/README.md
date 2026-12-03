@@ -53,6 +53,21 @@ Brug kun emner som er relevante for elevens faktiske læreplan; tilpas med emner
 
 Rapportér hvilke tests faktisk er kørt, og hvilke der ikke passer til elevens niveau. Dette er en syntetisk testplan, **ikke** resultatet af en gennemført test på elevens materiale.
 
+## V1.3 — faglig referenceramme (2024, pkt. 2.1–2.3)
+
+Kildekontrolleret 03.12.2026 i [læreplanen](https://uvm.dk/media/0e1jxnvs/240613-matematik-c-toaarig-hf-august-2024.pdf), s. 1–2. Kontrollér det faktiske planår. De følgende grupper er korte søgenøgler; opdel alle officielle mål og kernestofpunkter i en dækningsmatrix ved kørsel.
+
+| Fagligt område | Materiale at finde | Træning |
+|---|---|---|
+| Tal og algebra | Regneregler, ligninger, potens/rod, procent og rente | Manuel, grafisk og digital løsning hvor relevant; begrund mellemregninger |
+| Geometri | Trekanter, ensvinklethed, Pythagoras, trigonometriske forhold, dynamisk konstruktion | Mærket figur, beregning, konstruktion, betingelser |
+| Funktioner | Lineære og eksponentielle modeller, log10, grafer, tabeller, regressionsdata | Oversæt repræsentationer, beregn parametre, vurder modelrækkevidde |
+| Statistik og sandsynlighed | Grupperede/ugrupperede data, diagrammer, deskriptorer, udfaldsrum, kombinatorik | Beregn, visualisér, fortolk og kontrollér |
+
+Kompetencer på tværs: ræsonnement og udvalgte beviser, formelsprog, modellering, digitale metoder og faglig formidling. Find lokalt supplerende stof særskilt. En formelsamling dokumenterer ikke gennemført undervisning.
+
+**Præsentation:** Vis rigtige brøker, eksponenter og indekser i væsentlige formler, suppler med søgbar tekst. Tegn egne korrekte grafer/figurer hvor nødvendigt (akser, enheder, skala, punkter, forklaring). Kontrollér alle beregninger og definitioner; fx nævneren angiver antal lige store dele en helhed er opdelt i, ikke delens størrelse. Test både "isoler x" og "isolér x", "find x", "løs ligning". Skeln præcist mellem afvigelse med fortegn og absolut afvigelse. Vis manuel og digital fremgangsmåde separat under de relevante prøvevilkår.
+
 ## Officielle kilder
 
 - [Toårigt hf — læreplaner, vejledninger, formelsamlinger og vejledende opgaver](https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/fag-og-laereplaner/hf-laereplaner/)
