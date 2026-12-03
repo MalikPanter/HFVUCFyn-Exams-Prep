@@ -35,7 +35,7 @@ Spørg kun om oplysninger, der er nødvendige for at finde den rette læreplan o
 
 ### D. Udfør en verificerbar filgennemgang
 
-**V1.0 — obligatorisk:** Følg `templates/EXAM_READY_WORKFLOW.md`. Afklar og undersøg eksamenskrav (afsnit E) inden faglig prioritering. Udeluk genkendte tidligere projektoutput (`AI-Generated/` og `00_FIND_ALT_HER_...`) fra originalinventar og fagligt kildegrundlag; registrér dem separat til sammenligning. Arbejd i batches med dokumenteret fil-/sideomfang, og bevar en genoptagelsesliste i filoversigten, hvis arbejdet afbrydes. Tekstudtræk og ordmatch er ikke i sig selv faglig analyse. Læs de faktiske passager, kontrollér visuelle kilder og skeln mellem fuldt, delvist og ikke indholdsanalyseret. Bevar alle originale stier, også ved dubletter.
+**V1.2 — obligatorisk:** Følg `templates/EXAM_READY_WORKFLOW.md`. Afklar og undersøg eksamenskrav (afsnit E) inden faglig prioritering. Udeluk genkendte tidligere projektoutput (`AI-Generated/` og `00_FIND_ALT_HER_...`) fra originalinventar og fagligt kildegrundlag; registrér dem separat til sammenligning. Arbejd i batches med dokumenteret fil-/sideomfang, og bevar en genoptagelsesliste i filoversigten, hvis arbejdet afbrydes. Tekstudtræk og ordmatch er ikke i sig selv faglig analyse. Læs de faktiske passager, kontrollér visuelle kilder og skeln mellem fuldt, delvist og ikke indholdsanalyseret. Bevar alle originale stier, også ved dubletter.
 
 1. Gennemgå alle **tilgængelige** filer og undermapper inden for det valgte område. Arbejd systematisk og fortsæt, hvis der er flere sider eller filer.
 2. Registrér for hver fil: originalt filnavn, mappe/sti (hvis tilgængelig), filtype, om den blev læst, relevante emner, side- eller afsnitshenvisninger og eventuelle begrænsninger.
@@ -49,6 +49,8 @@ Spørg kun om oplysninger, der er nødvendige for at finde den rette læreplan o
 **FAGLIG KILDEAFGRÆNSNING:** At en fil ligger i Dansk-mappen, gør den ikke automatisk danskfaglig. Hvis en fil tilhører et andet fag, skal den stadig med i den fulde filoversigt med `uden for fagets emner`, men **ikke** i emneindeksets danskfaglige søgeresultater, faglige mål, dækningsvurdering eller AI-repetitionsnoter, bare fordi den indeholder almindelige ord som `analyse`, `diskussion` eller `vurdering`. En undtagelse kræver konkret, fagligt verificeret relevans, tydeligt forklaret. Et tekstmatch er ikke i sig selv faglig dokumentation.
 
 Angiv, hvor mange filer der blev fundet, gennemgået fuldt, gennemgået delvist og ikke kunne åbnes. **Sig aldrig »alle filer er analyseret«**, medmindre det faktisk er verificeret.
+
+**Prioriteret to-passage-gennemgang (V1.2):** Efter inventar: lav bred indholdstriage af alle tilgængelige kilder (teknisk tekstudtræk er ikke fuld analyse), derefter dyb gennemgang i batches. Prioritér officielle krav/undervisningsbeskrivelse → lærerark, lærebøger og faglige værktøjer → primærtekster, figurer, data, forsøg → elevbesvarelser/feedback → øvrige kilder og huller. Tilpas efter faktisk faglig relevans. Lad ikke et vigtigt langt fagkapitel stå ulæst, blot fordi mange korte opgaver er hurtigere at gennemgå. Markér lovende ulæste kilder særskilt, ikke som verificerede anbefalinger. Gør så meget som faktisk muligt; ingen fast fil-/sidegrænse eller kunstigt tidlig stopregel. Ved begrænset kapacitet: lever ærlig delvis pakke med prioriteret restarbejde og konkret genoptagelsesliste. Se `templates/EXAM_READY_WORKFLOW.md`.
 
 ### D2. Billeder, lyd og video — alle medietyper er relevante
 
@@ -121,6 +123,10 @@ Lav materialet til en almindelig HF-elev, som skal kunne **forstå og finde noge
 - I hovedindekset: søgbare almindelige spørgsmål/opgaveverber og fagord; kort svar/metode; **1–3 bedste verificerede kilder først** med begrundelse, præcis side/figur og reference til den faktiske forklaring i AI-PDF'en. Bevar øvrige kilder og rå teksttræf særskilt. Ctrl+F finder kun tekst der faktisk står i PDF'en; lov ikke semantisk søgning.
 - Den valgfri stave-PDF skal være nyttig i praksis: start med fagord og dokumenterede personlige fejl, udvid i kontrollerede batches. Angiv antal verificerede ord og realistiske stavevarianter. Fem eksempelord er kun en prototype, ikke et færdigt større opslag.
 
+**Dybde og komplet søgning (V1.2):** Hovedindekset må være kompakt, men kompendiet skal forklare faktisk relevante faglige underbegreber, modeller, formler og metoder med tilstrækkelig dybde. Ingen fast sidegrænse. Hvert centralt begreb skal kunne findes som konkret forklaring eller præcis henvisning til den, ikke kun via et filnavn i inventaret. Rangér primære kilder med begrundelse, bevar øvrige verificerede referencer. I relevante humanistiske fag: opret i kompendiet en konkret kildebelagt perspektiveringsoversigt over navngivne læste værker med ligheder, forskelle og relevans. I matematik/naturfag: forbind formler, betingelser, figurer og metoder; giv mellemregninger, kontrol af resultat og enheder samt forklaring på hvorfor. Undersøg hjælpemiddelregler **for hver delprøve**, og adskil træning fra tilladt brug. Ved Matematik C se `subjects/matematik-c/README.md`; verificér elevens niveau og læreplan.
+
+**Genbrugelig stavehjælp:** Ved relevant dansk skriftlig prøve læs `subjects/dansk-a/STAVEGRUNDLAG.md` og brug de allerede kildeangivne opslagsformer som grundlag for 07. Udvid med kontrollerede ord og dokumenterede personlige fejl. Hvis det fulde omfang ikke kan nås, lever et nyttigt, tydeligt begrænset opslag med kilder og tal; lad ikke verificeret grundlag gå tabt. Ingen massegenudgivelse, opfundne ord eller ukritiske rettelser.
+
 ### F. Generér kun nye PDF-filer
 
 Lav følgende selvstændige **søgbare, offline-læsbare PDF'er**. Brug klare titler, indholdsfortegnelse, sidetal og korte kildehenvisninger. Sørg for, at vigtige oplysninger også står som almindelig tekst i PDF'en, så Ctrl+F fungerer uden netforbindelse.
@@ -178,4 +184,4 @@ Begynd med at kontrollere, hvilke af de nødvendige kilder og elevfiler du fakti
 
 ---
 
-**Projektversion:** 1.1 · 2026-12-03. Se også [PDF-specifikation](templates/PDF_OUTPUT_SPEC.md) og [privacy og copyright](PRIVACY_AND_COPYRIGHT.md).
+**Projektversion:** 1.2 · 2026-12-03. Se også [PDF-specifikation](templates/PDF_OUTPUT_SPEC.md) og [privacy og copyright](PRIVACY_AND_COPYRIGHT.md).
