@@ -20,7 +20,7 @@ Se også [bedømmelsesmetoden](BEDOEMMELSE_OG_FAGLIGE_KRAV.md), [fagkataloget](.
 
 - [Ministeriets evalueringer af skriftlige prøver](https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/proever-og-eksamen/censor-og-bedoemmelse-af-proever/evaluering-af-proever/) — offentlig indgang med bl.a. Dansk A hf 2024. Vælg det faktiske fag og år.
 - [EMU – Dansk HF, prøver og eksamen](https://emu.dk/hf/dansk/proever-og-eksamen) — offentlig faglig vejledning, Råd og vink, genrer og censorrelaterede ressourcer; ikke i sig selv gældende lov.
-- [Prøvebanken](https://proevebanken.dk/) — tidligere opgaver; adgangsbegrænsninger respekteres. Brug kun faktisk tilgængelige og autoriserede opgaver; ingen adgangsomgåelse eller offentlig kopiering af beskyttet materiale. Søg tilsvarende officielle indgange for hvert andet fag.
+- [Prøvebanken](https://prøvebanken.dk/) — tidligere opgaver; adgangsbegrænsninger respekteres. Brug kun faktisk tilgængelige og autoriserede opgaver; ingen adgangsomgåelse eller offentlig kopiering af beskyttet materiale. Søg tilsvarende officielle indgange for hvert andet fag.
 
 Indgangene blev identificeret 3. december 2026. **Dette er ikke en fuldstændig gennemgang af alle tidligere opgaver eller alle fag.** Notér ved hver kørsel, hvilke konkrete vejledninger/opgaver der faktisk er læst, deres år og relevans. Historiske prøveopgaver er øvegrundlag, ikke fremtidsforudsigelser.
 
