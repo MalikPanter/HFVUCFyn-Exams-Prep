@@ -33,7 +33,7 @@ Hvis originale medier ikke er hentet til elevens offline-computer, er en filhenv
 
 ## 2. Arbejd i denne rækkefølge
 
-**V1.0:** Følg [EXAM_READY_WORKFLOW.md](EXAM_READY_WORKFLOW.md). Afgræns valgte filer og undersøg relevante officielle prøvekrav før faglig prioritering. Udeluk tidligere projektoutput fra originalinventar og fagligt kildegrundlag. Arbejd i dokumenterede fil-/sidebatches og bevar en genoptagelsesliste ved afbrydelse.
+**V1.2:** Bred indholdstriage før dybe batches; prioritér lærerressourcer og faglige lærebøger før korte elevbesvarelser, hvor relevant. Uafsluttede højværdikilder skal være synlige. Følg [EXAM_READY_WORKFLOW.md](EXAM_READY_WORKFLOW.md). Afgræns valgte filer og undersøg relevante officielle prøvekrav før faglig prioritering. Udeluk tidligere projektoutput fra originalinventar og fagligt kildegrundlag. Arbejd i dokumenterede fil-/sidebatches og bevar en genoptagelsesliste ved afbrydelse.
 
 **Fase A — Inventar, adgang og analyse (ingen produktion endnu)**
 1. Registrér hele **det delte område**, inklusive undermapper og alle medietyper. Gem en intern, fuldstændig kildefortegnelse med **præcise relative stier og filnavne for alle originale filer** og tællinger pr. filtype. **Selvstændige JPG/PNG/WEBP-filer skal tælles særskilt fra billedobjekter inde i PDF'er**; ukendte/uåbnelige filer skal stadig registreres.
