@@ -135,6 +135,18 @@ Brug et **syntetisk** datasæt, der indeholder en billedfil med relevant naturfa
 - [ ] Næste pilot: Matematik på elevens faktiske niveau (se [Matematik C-profil](subjects/matematik-c/README.md) hvis niveau C). Kontrollér V1.1's placering, FAG/PLACERING og de nye faglige krav.
 - [ ] Test i mindst én yderligere understøttet lagringsløsning før bred kompatibilitet påstås.
 
+## Test 7 — V1.3: Fagreference og faktisk kompetencedækning
+
+- [ ] Korrekt fag/niveau/uddannelsestype/årgang/termin; verificér alle faktiske prøveformer og hjælpemiddelregler.
+- [ ] Gældende læreplans mål, kernestof, supplerende stof og relevante produkt-/arbejdskrav gennemgået, før faglig filprioritering. Hver verificeret række er med i matrixen; en generisk søgeprofil erstatter ikke kilderne.
+- [ ] Test med syntetisk mappe uden et vigtigt kerneemne (fx statistik i Matematik C, hvis gældende 2024-plan): emnet står stadig i 03/00, og supplerende forklaring/øvelse har tydelig kilde og status, ikke påstået lokal undervisning.
+- [ ] Fagets karakteristiske materialer efterspørges og gennemgås: fx NF forsøgsdata/liste, KS bilag/statistik, engelsk lyd/ordforråd/kultur, idræt praktiske forløb, matematik grafer/formler.
+- [ ] Lokal evidensstatus og studiepakke-status rapporteres særskilt; hverken AI-forklaring eller kildefilens titel dokumenterer opnået kompetence.
+- [ ] Prøv en valgfagsprofil uden egen mappe og et fag på andet niveau. Krav udledes fra officiel kilde, ikke blot en lignende profil.
+- [ ] Fagligt korrekte formler/figurer og regnestykker kontrolleret. Mindst én relevant opgave pr. centralt område afprøvet eller restarbejde angivet. Test naturlige aliaser (isoler x/isolér x/find x).
+- [ ] Kilderangering begrundet; 07-varianter kan findes via 00 når relevant; 01 genereret efter supplerende PDF'er og 00 sidst.
+- [ ] V1.1's placering, versionering og alle beskyttelsesregler bevares.
+
 ## Testrapport
 
 Registrér dato, testansvarlig, lagringsform, fag, hvilke filer der blev tilgået, hvilke checks bestod/fejlede og observerede tekniske begrænsninger. Del aldrig private testdokumenter offentligt.
