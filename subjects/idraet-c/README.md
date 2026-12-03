@@ -11,6 +11,10 @@ Pkt. **4.2** beskriver **praktisk/mundtlig gruppeprøve**, med mulighed for indi
 
 Derfor er det **ikke nok at lave en boglig PDF med teoridefinitioner**. Eleven skal også kunne forbinde praktisk udførelse, træningsprincipper, bevægelse og teori.
 
+## V1.3 — materialetjek
+
+Med udgangspunkt i den eksisterende 2024-profil: find holdets faktiske aktivitetsforløb, øvelser og teknikker, opvarmnings- og træningsprogrammer, logbøger, testdata, samarbejds- og bevægelsesanalyse og tilhørende teori. Skeln boldspil, musik/bevægelse og øvrige idrætsdiscipliner; verificér den gældende læreplans præcise kategorier. For hvert forløb: praktisk færdighed, kriterier for udførelse, faglig begrundelse, øvelse og evaluering. PDF'er kan ikke erstatte elevens praktiske træning, og udokumenterede testresultater må ikke opfindes. Se [fagreference-workflow](../../templates/SUBJECT_REFERENCE_WORKFLOW.md).
+
 ## Output til eleven
 
 - Letforståelig forklaring af træningsprincipper og fysiologiske fagord.
