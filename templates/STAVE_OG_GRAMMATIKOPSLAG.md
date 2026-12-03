@@ -58,7 +58,7 @@ KILDE: [konkret verificeret ordbogsreference]
 
 ## Eksamensregler — check før hver generering og før eleven bruger PDF'en
 
-Den officielle [hjælpemiddeloversigt opdateret 7. april 2026](https://uvm.dk/media/odslzaxr/260407-25_31776-4-hjaelpemiddeloversigt-til-de-gymnasiale-proever-2026-april-2002218_1_1.pdf) angiver:
+Den officielle [hjælpemiddeloversigt (senest opdateret 23. februar 2026)](https://uvm.dk/media/odslzaxr/260407-25_31776-4-hjaelpemiddeloversigt-til-de-gymnasiale-proever-2026-april-2002218_1_1.pdf) angiver:
 - `§ 30`: Fysisk og lokalt lagret materiale er som udgangspunkt tilladt, **medmindre** bestemmelser for prøven eller læreplanen siger andet (side 4).
 - Gængs **stave- og grammatikkontrol i eget tekstbehandlingsprogram** (fx Word med bølgestreg og manuel rettelse) er tilladt; **omskrivningsforslag, AI-genereret tekst og avancerede redigeringsværktøjer** er ikke (side 10–11).
 - Den digitale ordbogs særregler (side 9–10), bl.a. forbud mod oversættelse af hele udtryk og hjælpemidler, hvis primære formål er formbestemmelse, skal ikke forveksles med en **statisk lokal læse-PDF**.
