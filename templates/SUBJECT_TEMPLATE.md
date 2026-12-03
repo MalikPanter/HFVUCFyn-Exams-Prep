@@ -32,6 +32,8 @@
 
 ## Fagligt overblik
 
+V1.3: Udarbejd et komplet, kildebelagt register over officielle mål, kernestof, supplerende stof, relevante produkt-/praktikkrav og prøveformer. Brug [fagets søgeindgang](../subjects/FAGFOKUS_OG_MATERIALE.md) til at tilføje konkrete materialetyper, faglige metoder, søgeord/aliaser, relevante figurer/formler, opgaveverber og øvelser. Se [SUBJECT_REFERENCE_WORKFLOW](SUBJECT_REFERENCE_WORKFLOW.md). Ved elevens private kørsel tilføjes faktisk kilde/side, lokal evidensstatus, separat studiepakke-status og mangler; del aldrig elevens oplysninger i repoet.
+
 | Emne eller kompetencemål | Kilde og afsnit | Status | Bemærkning |
 |---|---|---|---|
 | [emne] | [reference] | Ikke verificeret | [forklaring] |
