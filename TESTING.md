@@ -106,6 +106,22 @@ Brug et **syntetisk** datasæt, der indeholder en billedfil med relevant naturfa
 - [ ] En senere opdatering får nyt versions-/tidsstempel og ændrer ikke tidligere filer; hvis flere indeks eksisterer, fremgår det, hvilket der er nyest.
 - [ ] Utilgængelige kilder kan **ikke** maskeres som fuldt analyseret.
 
+## Test 5 — V1.0: Eksamensklar viden og genoptagelse
+
+- [ ] Gældende prøvekrav er undersøgt før faglig prioritering; mål og opgaveverber er forbundet med verificeret materiale, metode og øvelse.
+- [ ] Test mindst 10 realistiske søgninger (eller alle relevante hvis færre), inkl. spørgsmål, fagord, konkret værk/figur, metode, prøveform og evt. stavevariant; kontrollér første anbefalede opslag mod indholdet.
+- [ ] Første opslag giver kort svar/metode og 1–3 begrundet valgte kilder; øvrige kilder er bevaret. Rå teksttræf er særskilt.
+- [ ] Lærerark/skabeloner bevarer deres væsentlige struktur, metode og forbehold; lokale råd og bindende regler er adskilt.
+- [ ] Faktisk lærerfeedback, dokumenteret fejl og AI-øveforslag er adskilt. Ingen feedback opfundet.
+- [ ] Grundniveau, anvendelse og fordybelse understøtter centrale emner. Forbindelser mellem værker/figurer/metoder har verificerede kildesteder.
+- [ ] Autentiske tidligere opgaver og offentlig vejledning undersøges, hvor lovligt tilgængelig; kilde/år og adgangsbegrænsninger er anført, ingen spørgsmål forudsiges.
+- [ ] Et syntetisk datasæt med tidligere projekt-PDF'er: originalt antal er uændret, gamle AI-noter bruges kun til sammenligning.
+- [ ] Simulér afbrydelse efter en batch. Filoversigt viser præcise uafsluttede filer/sider, og en ny kørsel kan genoptage verificerede dele uden at ændre tidligere output.
+- [ ] Ingen PDF regnes som fuldt analyseret alene pga. tekstudtræk. Ved ufuldstændig analyse: DELVIST FÆRDIG.
+- [ ] Valgfrit større Dansk A-staveopslag: pilotmål ca. 100 verificerede opslagsord, 300 plausible unikke varianter og 15 relevante grammatikproblemer; afvigelser rapporteres, ingen ukontrollerede ord.
+- [ ] 01 laves efter øvrige supplerende PDF'er, hovedindeks sidst; endelige filer, placering, sidetal og søgbarhed kontrolleres.
+- [ ] Mål ved en faktisk elevtest, hvor hurtigt en bruger finder en brugbar forklaring offline. Ca. 10 sekunder er mål, ikke påstået resultat. Gentag efter pilot i andet fag og anden understøttet lagring.
+
 ## Testrapport
 
 Registrér dato, testansvarlig, lagringsform, fag, hvilke filer der blev tilgået, hvilke checks bestod/fejlede og observerede tekniske begrænsninger. Del aldrig private testdokumenter offentligt.
