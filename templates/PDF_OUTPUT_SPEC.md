@@ -91,6 +91,16 @@ Rapporten skal tydeligt oplyse, om resultatet dækker en **udvalgt mappe** eller
 - Skal tydeligt vise dokumenteret/ikke dokumenteret indhold og må ikke foregive at være en komplet gengivelse af enhver originalfil.
 - Genudgiv ikke hele beskyttede lærebøger, beskyttede billeder eller længere beskyttede tekster. Hvis eleven lovligt selv ejer rettigheder til egne noter, kan vedkommende særskilt bede om en ny PDF-eksportkopi; originalen må stadig ikke ændres.
 
+### `07_STAVE_OG_GRAMMATIKOPSLAG_<FAG>_<DATO-VERSION>.pdf` (valgfri)
+
+- Lav kun hvis det konkrete fag har en relevant skriftlig prøve og hjælp til stavning/grammatik er nyttigt for eleven.
+- PDF'en skal indeholde **de konkrete fejlstavninger som søgbar tekst**, ikke kun korrekt stavede ord. `Ctrl+F` er en eksakt tekstsøgning og finder ellers ikke fejlformen.
+- Skriv kildekontrolleret korrekt stavemåde, en kort forklaring og fx korrekt bøjningsform; mærk ord der er **forskellige gyldige ord** og skal vælges efter kontekst (fx `ligger/lægger`) adskilt fra sikre stavefejl.
+- Brug et realistisk udvalgt ordforråd og plausible fejlstavninger; **påstå aldrig at dække alle danske ord eller alle tænkelige fejl**. Enorme, ukontrollerede lister er dårligere end et pålideligt, hurtigt opslag.
+- Kopiér ikke hele kommercielle eller officielle ordbøger eller deres beskyttede definitioner. Dokumentér hvilken retskrivningskilde, der faktisk er brugt.
+- Læg PDF'en i `AI-Generated/<kørsel>/`, og inkludér **faktiske opslag** i hovedindekset, som stadig produceres sidst.
+- Se den fulde [stave- og grammatik-specifikation](STAVE_OG_GRAMMATIKOPSLAG.md).
+
 ## Sprog og læsbarhed (obligatorisk)
 
 **PDF'erne skal kunne forstås af en almindelig HF-elev uden at kende emnet i forvejen.** Gør dem lette at skimme, men komplette nok til en faglig forklaring.
