@@ -1,8 +1,10 @@
-# Eksamensklar viden og kvalitet — V1.2
+# Eksamensklar viden og kvalitet — V1.3
 
 Gælder alle HF-fag og faktisk verificerede prøveformer. Dette er arbejdsstandarden for masterprompten; ingen nye obligatoriske elev-PDF'er. Formålet er at gøre viden anvendelig, ikke blot søgbar.
 
 ## 1. Start med kravene
+
+**Obligatorisk V1.3:** Følg [SUBJECT_REFERENCE_WORKFLOW](SUBJECT_REFERENCE_WORKFLOW.md) og [fagenes materialebehov](../subjects/FAGFOKUS_OG_MATERIALE.md). Byg en uafhængig reference-/dækningsmatrix af alle faktiske officielle mål, kernestofpunkter, øvrige relevante krav og prøveformer FØR faglig analyse. Brug den til at styre materialejagt, prioritering, supplement og kvalitetskontrol. Skeln dokumenteret lokal undervisning fra dækning i den genererede pakke.
 
 Brug `FAG` til at vælge fag og `PLACERING` til at afgrænse noternes mappe/sti/link. Fagets navn behøver ikke matche mappenavnet. Efter afgrænsning af elevens valgte mappe: fastlæg fag, niveau, uddannelsestype, læreplan, overgangsregler og prøveformer så vidt verificerbart. Hent officielle faglige mål, kernestof, bedømmelse, prøveform og hjælpemidler **før faglig prioritering og produktion**. Manglende oplysninger stopper ikke al gennemgang: angiv arbejdsgrundlag og usikkerhed, og fortsæt med verificerede dele. Skeln mellem undervisningsbeskrivelse, gældende regler, vejledninger, lokale skabeloner og AI-eksempler.
 
@@ -72,6 +74,8 @@ Indled med kort søgeguide og opgaveorienteret quick-reference. For hver priorit
 For hvert verificeret vigtigt begreb/metode/figur skal der være en rigtig forklaring eller et direkte opslag til den, ikke blot en fil i originalregistret. Skeln hovedopslag fra sekundære henvisninger; medtag alle relevante fund og de øvrige originalstier. Rangér 1–3 primære kilder med en kort konkret begrundelse, og adskil lovende ulæste kilder fra verificerede. Tilføj navigationssidetal og bogmærker hvis understøttet. Brug fagets undervisningssprog, almindelige aliaser og passende tegnvarianter (CO2/CO₂, osv.). Rank efter faktisk relevans, klarhed, kildens autoritet og egnethed, ikke antal ordmatch. Ingen falske rangeringer.
 
 ## 7. Kontrol før aflevering
+
+**V1.3:** gennemfør fagreferencens dækningsport. Alle verificerede mål/kernestofrækker skal have to separate statusser (lokal evidens og studiepakke); også manglende materiale skal fremgå af 03 og 00. Test mindst ét relevant eksempel pr. centralt emneområde, flere naturlige søgealiaser og korrekte figurer/formler. Kontrollér alle genererede regnestykker uafhængigt. Begrund kilderangering. 01 skal produceres efter øvrige supplerende PDF'er, og 00 sidst.
 
 Kontrollér uafhængigt af genereringsplanen mod faktiske filer: inventar, status, alle nye PDF'er, sidetal, layout, søgbart tekstlag og placering. Kontrollér et varieret udsnit af faktiske kildepassager og eksempler (ikke kun indholdsfortegnelser), herunder både prøveformer, medier og mindst én kildekonflikt hvis relevant. Ret kladder inden offentliggørelse til elevens lager; bevar afsluttede versioner. Hvis kontrol ikke kan gennemføres, rapportér begrænsning.
 
