@@ -5,7 +5,7 @@
 | Område | Officiel kilde | Anvendelse |
 |---|---|---|
 | Lokale eksamensoplysninger | [HF & VUC FYN: HF-eksamen](https://www.vucfyn.dk/studieinfo/eksamen/hf-eksamen/) | Lokale administrative og praktiske oplysninger |
-| Gældende hjælpemiddelregler | [STUK: Hjælpemiddeloversigt, 7. april 2026 (PDF)](https://uvm.dk/media/odslzaxr/260407-25_31776-4-hjaelpemiddeloversigt-til-de-gymnasiale-proever-2026-april-2002218_1_1.pdf) | Overordnede regler, undtagelser og fagspecifikke hjælpemidler |
+| Gældende hjælpemiddelregler | [STUK: Hjælpemiddeloversigt, senest opdateret 23. februar 2026 (PDF)](https://uvm.dk/media/odslzaxr/260407-25_31776-4-hjaelpemiddeloversigt-til-de-gymnasiale-proever-2026-april-2002218_1_1.pdf) | Overordnede regler, undtagelser og fagspecifikke hjælpemidler |
 | Fag på toårigt hf | [Læreplaner til hf](https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/fag-og-laereplaner/hf-laereplaner/) | Vælg korrekt fag, niveau og læreplansår |
 | Fag på hf-enkeltfag | [Læreplaner til hf-enkeltfag](https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/fag-og-laereplaner/hf-e-laereplaner/) | Vælg korrekt fag, niveau og læreplansår |
 | Valgfag og særlige fag | [Læreplaner til valgfag](https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/fag-og-laereplaner/valgfag-laereplaner/) | Find fagspecifikke niveauer, versioner og vejledninger |
