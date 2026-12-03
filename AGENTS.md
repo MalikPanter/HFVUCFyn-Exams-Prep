@@ -60,7 +60,9 @@ Mark `SOURCE-VERIFIED EXAMPLE — NOT VERIFIED FOR A SPECIFIC STUDENT` if the cu
 - Virtual organization never moves or renames source materials. Creating new files, including one new index in a subject root if allowed, does not authorize modification of original files.
 - Do not modify README onboarding flow in a way that requires any particular cloud service, website or app.
 
-## V1.3 exam-ready workflow
+## V1.3.1 exam-ready workflow
+
+Consult `subjects/FAGKILDEREGISTER.md` for the individual subject and level before analyzing files. It contains source routes and material discovery hints for 46 catalogue subjects/groups/projects, not 46 fully verified curricula. Use the linked version-specific profiles where applicable; otherwise research the official document. Do not equate catalogue entries with current school offerings, or stx/hhx curricula with applicable HF requirements without verification.
 
 Before student content analysis, build a version-specific official curriculum reference matrix using `templates/SUBJECT_REFERENCE_WORKFLOW.md` and `subjects/FAGFOKUS_OG_MATERIALE.md`. The latter is a broad discovery aid, not a verified curriculum for every level. Read all applicable objectives, core content, supplementary/local requirements, exam modes and criteria. Seek subject-specific evidence (data, original texts, practical work, diagrams, code, audio); distinguish local evidence from generated study coverage; track missing topics and provide separately labelled verified supplements where possible. Do not upload student data. Validate subject-specific representations and calculations and keep the existing folder layout.
 
