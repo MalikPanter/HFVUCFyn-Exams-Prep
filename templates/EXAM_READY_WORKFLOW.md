@@ -1,4 +1,4 @@
-# Eksamensklar viden og kvalitet — V1.1
+# Eksamensklar viden og kvalitet — V1.2
 
 Gælder alle HF-fag og faktisk verificerede prøveformer. Dette er arbejdsstandarden for masterprompten; ingen nye obligatoriske elev-PDF'er. Formålet er at gøre viden anvendelig, ikke blot søgbar.
 
@@ -16,6 +16,21 @@ Undersøg også autentiske tidligere prøveopgaver, offentliggjorte evalueringer
 - Bevar checkpoints under arbejdet i tilgængeligt arbejdsområde. Ved afbrydelse skal elevens filoversigt/slutrapport indeholde en **konkret genoptagelsesliste** (mappe, fil, sidetal/interval, status og resterende arbejde) og faktisk seneste gennemførte batch. Brug en ny versionsmappe ved næste kørsel; gendan kun verificerbar fremdrift fra tidligere oversigter, genkontrollér ændrede filer og markér ukendt status. Ingen løfter om baggrundsarbejde, ubegrænset hukommelse eller automatisk videreførelse. Ingen nye obligatoriske apps eller elev-databaser.
 - Bit-identiske kilder kan analyseres én gang, men alle originale stier skal registreres. Samme filnavn er ikke bevis for samme indhold. Ingen originaler eller afsluttede versioner ændres.
 
+### Prioriteret gennemgang i to passager (V1.2)
+
+**Mål: bred faglig dækning OG dybde, ikke blot flere fuldt læste små filer.** Før valg af dybe batches: lav en bred førstegangsgennemgang af samtlige tilgængelige originaler. Registrér læsbarhed, kildetype, emner, relevante sider og medietyper. Tekstudtræk er kun teknisk dækning; markér forskellen på gennemset indhold og ordmatch. For lange filer: gennemgå overskrifter, indholdsfortegnelse og relevante passager; for billeder/medier kontrollér faktisk indhold, hvor muligt. Filnavne alene er ikke bevis for indhold.
+
+Derefter prioritér dyb gennemgang efter forventet og faktisk eksamensværdi:
+1. Officielle prøvekrav og faktisk undervisningsbeskrivelse/prøveoplæg.
+2. Lærerens metodeark, formelsamlinger, modeller, faglige lærebøger og værktøjsvejledninger.
+3. Primærtekster, undervisningsmaterialer, figurer, data og forsøg.
+4. Elevbesvarelser, faktisk lærerfeedback, fejl og personlige øvelser.
+5. Øvrige relevante filer, dybere passager, medieanalyse og huller.
+
+Filernes mapper/navne kan styre **køen**, ikke fastslå deres faglige indhold. Store autoritative kapitler må ikke fravælges til fordel for mange korte afleveringer. Gennemgå højværdikilder til hvert relevant centralt mål før generering; brug resten af kapaciteten på bredde og dybde. En stærk kilde, der endnu ikke er gennemgået, markeres som **lovende, ikke verificeret** med konkret restarbejde — aldrig som verificeret anbefaling. Klassificér tydeligt irrelevant indhold, men påstå ikke at kende indholdet af ulæste filer. Prioriteringslisten tilpasses faget, fx fagligt afgørende forsøg eller lærerfeedback tidligere når relevant.
+
+**Stopbetingelse:** Et antal analyserede filer eller et antal genererede PDF-sider er ikke en stopregel. Fortsæt så længe værktøjer og kapacitet reelt tillader det. Hvis der må afleveres delvist, bevar det faktisk fundne materiale og eksakte genoptagelsespunkter, især ulæste højværdikilder. Rapportér antal teknisk registrerede, indholdsanalyserede og uafsluttede højværdikilder; sammenlign ikke teknisk søgning med fuld læsning. Før ny kørsel: genbrug kun verificerbar, kildebaseret fremdrift og tjek ændrede kilder. Brug aldrig tidligere AI-noter som selvstændigt fagligt bevis.
+
 ## 3. Vurder kilderne før du skriver
 
 Klassificér hver kilde: officiel regel; officiel vejledning/evaluering; lærerens instruktion/skabelon; faglig lærebog/primærtekst; elevens noter/besvarelse; lærerfeedback; AI-forklaring. Kildens funktion afgør rang: officielle regler for prøvekrav; fagligt autoritative kilder for fakta/metode; originalværket for tekstnedslag; lokale lærerark for klassens arbejdsmetoder. Elevens tidligere svar er eksempler, ikke facit. Bevar relevante lokale instruktioner, trin, forbehold, struktur og anbefalede omfang, men adskil dem fra officielle krav. Ved modstrid: vis hvad der er uenigt, kontroller og forklar usikkerheden. Gæt ikke.
@@ -31,9 +46,9 @@ Lav internt en matrix: prøveform → fagligt mål → opgaveverbum/opgavetype �
 - Sprog: forklar ordvalg, anvend grammatik, tal om en tekst, skriv i relevant genre.
 Tilpas præcist til verificerede mål; ikke alle fag har begge prøver.
 
-For hvert centralt emne: kort begrebsforklaring, **grundniveau** (hvad/hvorfor), **anvendelse** (trinvis fremgangsmåde og gennemarbejdet eksempel), **fordybelse** (nuancer, begrænsninger og alternative fortolkninger hvor fagligt relevante). Mærk niveauer som læse-/øveniveauer, ikke officielle karakterniveauer. Skriv hvordan emnet anvendes i hver faktisk relevant prøveform. Giv konkret kontrast mellem observation og begrundet analyse/udregning; eksempler er AI-øvelser, ikke færdige svar på kommende prøver.
+For hvert centralt emne: kort begrebsforklaring, men dæk faktisk de faglige underbegreber og væsentlige metoder, ikke kun en overskrift. Giv hvert selvstændigt vigtigt begreb en søgbar forklaring og anvendelse. Ingen fast én-side-pr.-emne-grænse for kompendiet; komplekse emner må fylde flere sider. Bevar nyttige lokale trin, eksempler og detaljer i egne ord med kilde. Derefter: **grundniveau** (hvad/hvorfor), **anvendelse** (trinvis fremgangsmåde og gennemarbejdet eksempel), **fordybelse** (nuancer, begrænsninger og alternative fortolkninger hvor fagligt relevante). Mærk niveauer som læse-/øveniveauer, ikke officielle karakterniveauer. Skriv hvordan emnet anvendes i hver faktisk relevant prøveform. Giv konkret kontrast mellem observation og begrundet analyse/udregning; eksempler er AI-øvelser, ikke færdige svar på kommende prøver.
 
-For humanistiske fag: opbyg et netværk over faktisk læste værker, tema, periode, virkemidler, kontraster og relevante perspektiveringer. For naturfag/matematik: forbind metoder, formler, data, figurer og begrænsninger. Hver forbindelse kræver dokumenterede kildesteder på begge sider; foreslåede fortolkninger mærkes som sådanne. Undgå falske forbindelser baseret på almindelige ord.
+For humanistiske fag: opbyg et netværk over faktisk læste værker, tema, periode, virkemidler, kontraster og relevante perspektiveringer. Indsæt i 06 en konkret perspektiveringsoversigt med navngivne værkpar, hvad de har til fælles, hvad der adskiller dem, hvorfor sammenstillingen er fagligt relevant, og kilde/side for hver tekst. Vis kun dokumenterede forbindelser; hvis kun ét værk er læst, angiv begrænsningen og næste mulige kilde til gennemgang. For naturfag/matematik: forbind metoder, formler, data, figurer og begrænsninger. Hver forbindelse kræver dokumenterede kildesteder på begge sider; foreslåede fortolkninger mærkes som sådanne. Undgå falske forbindelser baseret på almindelige ord.
 
 ## 5. Generér indholdet i eksisterende PDF'er
 
@@ -42,7 +57,7 @@ For humanistiske fag: opbyg et netværk over faktisk læste værker, tema, perio
 - 04: korte metoder, fejl/feedback, målrettede øvelser og svarforklaringer.
 - 05: særskilte prøveformer, verificerede krav, opgaveverber, detaljerede lokale vejledninger, øveplaner, tidligere autentiske eksempler/vejledninger når tilgængelige, hjælpemidler og forbehold.
 - 06: selvstændige forklaringer på tre niveauer, konkrete eksempler, perspektiverings-/metodeforbindelser, mundtlig/skriftlig anvendelse.
-- 07: valgfri udvidet stave- og grammatikreference efter særskilt spec.
+- 07: valgfri udvidet stave- og grammatikreference efter særskilt spec. For Dansk: brug det genbrugelige, kildeangivne `subjects/dansk-a/STAVEGRUNDLAG.md`, udvid efter elevens behov og verificerbare kilder; markér begrænset omfang i stedet for at undlade alt, når et brugbart grundlag findes.
 - 01: generér sidst blandt supplerende PDF'er, efter de faktisk er klar; hovedindekset må stå som planlagt, endnu ikke verificeret, indtil det er genereret. Det endelige chatresumé oplyser faktisk status.
 - 00: generér hovedindekset sidst efter validering af supplerende PDF'er. Gem direkte i fagets `AI-Generated/`-mappe med unik dato/version; 01–07 ligger i `AI-Generated/<kørsel>/`. Ingen nye PDF'er i fagmappens rod. Behold gamle indeks på deres oprindelige placering. Ingen nye obligatoriske dokumenttyper.
 
@@ -54,7 +69,7 @@ Indled med kort søgeguide og opgaveorienteret quick-reference. For hver priorit
 3. **Start her**: 1–3 bedste verificerede henvisninger med filnavn, præcis side/figur og begrundelse for rangeringen (forklarer, model, træning, kildebevis).
 4. **Anvendelse**: hvad eleven skal gøre mundtligt/skriftligt; link/henvis til konkrete brødtekstsider i kompendium og repetitionsnoter.
 5. **Mere**: øvrige relevante dokumenter og eventuelle rå teksttræf i separat register. Bevar alle originale filstier i kildeoversigt; rå træf er ikke verificeret faglig forklaring.
-Tilføj navigationssidetal og bogmærker hvis understøttet. Brug fagets undervisningssprog, almindelige aliaser og passende tegnvarianter (CO2/CO₂, osv.). Rank efter faktisk relevans, klarhed, kildens autoritet og egnethed, ikke antal ordmatch. Ingen falske rangeringer.
+For hvert verificeret vigtigt begreb/metode/figur skal der være en rigtig forklaring eller et direkte opslag til den, ikke blot en fil i originalregistret. Skeln hovedopslag fra sekundære henvisninger; medtag alle relevante fund og de øvrige originalstier. Rangér 1–3 primære kilder med en kort konkret begrundelse, og adskil lovende ulæste kilder fra verificerede. Tilføj navigationssidetal og bogmærker hvis understøttet. Brug fagets undervisningssprog, almindelige aliaser og passende tegnvarianter (CO2/CO₂, osv.). Rank efter faktisk relevans, klarhed, kildens autoritet og egnethed, ikke antal ordmatch. Ingen falske rangeringer.
 
 ## 7. Kontrol før aflevering
 
@@ -62,4 +77,4 @@ Kontrollér uafhængigt af genereringsplanen mod faktiske filer: inventar, statu
 
 Prøv mindst 10 realistiske søgninger (eller alle relevante hvis færre): ukendt fagord, almindelig opgaveformulering, metode, konkret værk/figur, mundtlig og skriftlig hvor relevant, kilde og evt. stavevariant. Tjek at første anbefalede opslag faktisk hjælper. Målet er højst ca. 10 sekunders menneskelig opslagstid, **ikke en garanti**; adskil teknisk søgetest fra en reel målt brugertest. Rapportér testede søgeord, resultat og mangler kort i slutrapport. Kontroller at PDF'er kan åbnes lokalt uden net; cloudlinks er ikke offline-adgang.
 
-Slutrapporten viser faktisk resultat, mangler og genoptagelsespunkter, pr. prøveform, antal analyserede filer, og alle nye filer, med hjælpemiddelstatus. `FÆRDIG` kun når alle obligatoriske leverancer og kontroller faktisk er gennemført. Ellers `DELVIST FÆRDIG`, også når alle PDF'er er oprettet men analysen er ufuldstændig.
+Slutrapporten viser faktisk resultat, mangler og genoptagelsespunkter, pr. prøveform og delprøve, antal analyserede filer, uafsluttede højværdikilder, samt alle nye filer med hjælpemiddelstatus. Kontrollér faglige underbegreber, formler og selvstændige forklaringer mod det læste materiale; søgning i filnavne alene er ikke bestået. Ved hvert hjælpemiddelbegrænset prøveafsnit skal forberedelsesmateriale og materiale tilladt under prøven adskilles tydeligt. `FÆRDIG` kun når alle obligatoriske leverancer og kontroller faktisk er gennemført. Ellers `DELVIST FÆRDIG`, også når alle PDF'er er oprettet men analysen er ufuldstændig.
