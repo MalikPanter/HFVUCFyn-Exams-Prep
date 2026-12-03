@@ -33,6 +33,8 @@ Hvis originale medier ikke er hentet til elevens offline-computer, er en filhenv
 
 ## 2. Arbejd i denne rækkefølge
 
+**V1.0:** Følg [EXAM_READY_WORKFLOW.md](EXAM_READY_WORKFLOW.md). Afgræns valgte filer og undersøg relevante officielle prøvekrav før faglig prioritering. Udeluk tidligere projektoutput fra originalinventar og fagligt kildegrundlag. Arbejd i dokumenterede fil-/sidebatches og bevar en genoptagelsesliste ved afbrydelse.
+
 **Fase A — Inventar, adgang og analyse (ingen produktion endnu)**
 1. Registrér hele **det delte område**, inklusive undermapper og alle medietyper. Gem en intern, fuldstændig kildefortegnelse med **præcise relative stier og filnavne for alle originale filer** og tællinger pr. filtype. **Selvstændige JPG/PNG/WEBP-filer skal tælles særskilt fra billedobjekter inde i PDF'er**; ukendte/uåbnelige filer skal stadig registreres.
 2. Kontrollér, hvilke filer der kan åbnes helt, delvist eller slet ikke, og registrér præcis original sti og navn.
@@ -40,6 +42,8 @@ Hvis originale medier ikke er hentet til elevens offline-computer, er en filhenv
 4. Registrér undervisningsbeskrivelse, aktuelle fag-/niveauoplysninger og officielle bedømmelseskriterier, når de faktisk er dokumenteret.
 
 **Fase B — Virtuel organisering (stadig ingen PDF-produktion)**
+
+Brug opgavematrix, kildetype/reliabilitet, faktisk lærerfeedback og kildebelagte faglige forbindelser; rank kilder efter relevans og autoritet, ikke ordmatch.
 1. Sortér **referencer** i fag → emner → underemner → filer → præcise sidetal, slides, figurer eller tidsstempler.
 2. Find relaterede emner, billeder, klip og mangler. Lav et internt indeksudkast og en plan for supplerende noter.
 3. **Flyt, omdøb eller reorganisér aldrig originale filer**. »Organisering« er her en **virtuel katalogisering** og eventuelt nye outputmapper, ikke ændring af elevens materiale.
@@ -52,6 +56,8 @@ Hvis originale medier ikke er hentet til elevens offline-computer, er en filhenv
 4. Efter produktionen: kontrollér de faktiske PDF-filenames og sidetal. Man må ikke referere til en fremtidig ikke-eksisterende fil. **Indeksets henvisninger til AI-PDF'er skal pege på faktisk forklarende brødtekst, ikke sidetal fundet alene i dokumentets indholdsfortegnelse.**
 
 **Fase D — Byg den store søge-PDF TIL SIDST**
+
+Giv korte opgaveorienterede opslag, almindelige spørgsmål og 1–3 bedste verificerede kilder først; bevar fulde referencer og rå træf separat. Se den obligatoriske V1.0-standard.
 1. Lav `00_FIND_ALT_HER_<FAG>_<DATO-OG-VERSION>.pdf` med **samtlige verificerede originalkilder og de nye PDF'er**.
 2. Placér den **direkte øverst i elevens eksisterende fagmappe**, når det er muligt at **oprette en ny fil uden at ændre andre filer**, fx `HF/2 year/Historie/00_FIND_ALT_HER_HISTORIE_2026-11-16_01.pdf`.
 3. Hvis elevens filer ikke ligger opdelt i fagmapper, eller der kun er direkte uploads: lav én tydeligt mærket **fagvis pakke** (en ny fag-undermappe i det autoriserede outputområde, ikke en ændring af originalernes placering), eller aflever den klart navngivne PDF i samtalen med instruktion om manuel placering.
@@ -86,6 +92,9 @@ Dette løser nødvendigheden af først at lave de øvrige PDF'er og **derefter**
 - Det er ikke et krav, at alle medier kan omsættes til fuldstændig information. Dokumentér udeladelser og usikkerhed.
 
 ## 6. Validering af hovedindekset
+
+- [ ] Mindst 10 realistiske søgninger (eller alle relevante hvis færre) afprøvet med verificeret første opslag. Rapportér teknisk test separat fra målt menneskelig brugertest.
+- [ ] Kildeinventar udelukker tidligere projektoutput, som registreres separat. Reelle analyseintervaller og resterende arbejde er angivet.
 
 - [ ] Én separat **00_FIND_ALT_HER** PDF per fag, nem at finde.
 - [ ] En elev kan søge `drivhuseffekten`, `CO₂` og et alternativt fagudtryk med `Ctrl+F`.
