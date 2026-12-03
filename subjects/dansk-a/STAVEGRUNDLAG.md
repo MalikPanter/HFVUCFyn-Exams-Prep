@@ -1,6 +1,6 @@
-# Dansk A — genbrugeligt stavegrundlag (pilot 0.1)
+# Dansk A — genbrugeligt stavegrundlag (pilot 0.2)
 
-Kontrolleret 3. december 2026. **18 moderne opslagsformer** er kontrolleret mod de viste DDO-opslag, med 54 selvstændigt konstruerede søgevarianter. DDO er dokumentation for den viste moderne ordform, ikke den normative Retskrivningsordbog. Ved normtvivl, bøjning og flere tilladte former: kontrollér [Retskrivningsordbogen](https://ro.dsn.dk/) / [Dansk Sprognævn](https://dsn.dk/organisation-og-lovgivning/opgaver/retskrivningen/).
+Kontrolleret 3. december 2026. **30 moderne opslagsformer** er kontrolleret mod de viste DDO-opslag, med 90 selvstændigt konstruerede søgevarianter. DDO er dokumentation for den viste moderne ordform, ikke den normative Retskrivningsordbog. Ved normtvivl, bøjning og flere tilladte former: kontrollér [Retskrivningsordbogen](https://ro.dsn.dk/) / [Dansk Sprognævn](https://dsn.dk/organisation-og-lovgivning/opgaver/retskrivningen/).
 
 Dette er en lille kurateret studiehjælp, ikke en ordbog eller et komplet stavekontrolsystem. Ingen kopierede ordbogsdefinitioner, citater eller komplette ordlister; ingen private elevdata. Varianterne er genererede plausible eller mekaniske taste-/stavevarianter, ikke dokumenteret hyppige fejl. **Muligt tilsigtet ord** betyder ikke, at alle andre fortolkninger er udelukket; ved tvetydighed vis flere kandidater og bed eleven bruge kontekst. Kontroller dubletter og eventuelle gyldige alternative former, før udvidelser indgår. Behold kilde og verifikationsdato ved genbrug.
 
@@ -24,6 +24,20 @@ Dette er en lille kurateret studiehjælp, ikke en ordbog eller et komplet stavek
 | perspektiv | perspiktiv; perspektivv; perspekitv | [DDO](https://ordnet.dk/ddo/ordbog/perspektiv) |
 | relevant | rellevant; relevandt; relevannt | [DDO](https://ordnet.dk/ddo/ordbog/relevant) |
 | struktur | strucktur; strukktur; strukturr | [DDO](https://ordnet.dk/ddo/ordbog/struktur) |
+| selvfølgelig | selvføgelig; selvfølig; selvføllgelig | [DDO](https://ordnet.dk/ddo/ordbog/selvf%C3%B8lgelig) |
+| desværre | desvære; dessværre; desværer | [DDO](https://ordnet.dk/ddo/ordbog/desv%C3%A6rre) |
+| eksempelvis | exempelvis; eksemplevis; eksemppelvis | [DDO](https://ordnet.dk/ddo/ordbog/eksempelvis) |
+| overbevisende | overbevisene; overbevisnde; overbevisendde | [DDO](https://ordnet.dk/ddo/ordbog/overbevisende) |
+| beskrivelse | beskrivesle; beskivelse; beskrivelese | [DDO](https://ordnet.dk/ddo/ordbog/beskrivelse) |
+| sammenhæng | samenhæng; sammenhæg; sammenhænng | [DDO](https://ordnet.dk/ddo/ordbog/sammenh%C3%A6ng) |
+| sammenligning | samenligning; sammenlignig; sammenlignning | [DDO](https://ordnet.dk/ddo/ordbog/sammenligning) |
+| nuancere | nuansere; nuancre; nuanceree | [DDO](https://ordnet.dk/ddo/ordbog/nuanceres) |
+| indledning | inledning; indlednig; indlednning | [DDO](https://ordnet.dk/ddo/ordbog/indledning) |
+| virkemiddel | virkemidel; virkemidell; virkemmidel | [DDO](https://ordnet.dk/ddo/ordbog/virkemiddel) |
+| modtager | modtagger; motager; modtaager | [DDO](https://ordnet.dk/ddo/ordbog/modtager) |
+| budskab | buskab; budskabb; budskap | [DDO](https://ordnet.dk/ddo/ordbog/budskab) |
+
+**Udvidelse 03.12.2026:** de 12 nye opslagsformer er fundet i DDO's aktuelle opslag eller søgeresultater for opslaget. Varianter er mulige søgeord, ikke dokumentation for fejlhyppighed eller normstatus; fx budskap kan være korrekt på et andet sprog. Bevar kontekst og slå tvivl op i RO. DDO er ikke normgivende.
 
 ## Grammatik: genbrugelige kildeindgange
 
@@ -31,4 +45,4 @@ Dette er en lille kurateret studiehjælp, ikke en ordbog eller et komplet stavek
 
 ## Anvendelse
 
-Brug dette offentlige grundlag direkte i 07, når en dansk stavereference er relevant. Behold kildestatus og dato, udvid med verificerede former og privat dokumenterede elevfejl (kun i elevens private output). Ingen behov for at gentage samme opslag i hver kørsel, medmindre kilden er ændret eller tvivl opstår. Kontrollér aktuelle eksamensregler. Hvis yderligere opslag ikke kan verificeres, lever den begrænsede brugbare reference med optælling og status. Undlad ikke hele PDF'en alene fordi målet på ca. 100 ord ikke nås. 18 ord er **ikke** det fulde mål; udvid gradvist efter kilde- og rettighedskontrol. Se [specifikationen](../../templates/STAVE_OG_GRAMMATIKOPSLAG.md).
+Brug dette offentlige grundlag direkte i 07, når en dansk stavereference er relevant. Behold kildestatus og dato, udvid med verificerede former og privat dokumenterede elevfejl (kun i elevens private output). Ingen behov for at gentage samme opslag i hver kørsel, medmindre kilden er ændret eller tvivl opstår. Kontrollér aktuelle eksamensregler. Hvis yderligere opslag ikke kan verificeres, lever den begrænsede brugbare reference med optælling og status. Undlad ikke hele PDF'en alene fordi målet på ca. 100 ord ikke nås. 30 ord er **ikke** det fulde mål; udvid gradvist efter kilde- og rettighedskontrol. Se [specifikationen](../../templates/STAVE_OG_GRAMMATIKOPSLAG.md).
