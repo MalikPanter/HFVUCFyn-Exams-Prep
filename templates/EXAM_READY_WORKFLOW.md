@@ -1,4 +1,6 @@
-# Eksamensklar viden og kvalitet — V1.3
+# Eksamensklar viden og kvalitet — V1.4
+
+Følg [REFERENCE_REUSE_AND_QA](REFERENCE_REUSE_AND_QA.md): genbrug matchende kildekontrolleret matrix, brug kapacitet på faglig filanalyse, adskil proveniens fra analyse og relevans, og afstem faktiske nye PDF'er og søgenøgler. Denne præcisering supplerer de tidligere regler.
 
 Gælder alle HF-fag og faktisk verificerede prøveformer. Dette er arbejdsstandarden for masterprompten; ingen nye obligatoriske elev-PDF'er. Formålet er at gøre viden anvendelig, ikke blot søgbar.
 
@@ -34,6 +36,8 @@ Filernes mapper/navne kan styre **køen**, ikke fastslå deres faglige indhold. 
 **Stopbetingelse:** Et antal analyserede filer eller et antal genererede PDF-sider er ikke en stopregel. Fortsæt så længe værktøjer og kapacitet reelt tillader det. Hvis der må afleveres delvist, bevar det faktisk fundne materiale og eksakte genoptagelsespunkter, især ulæste højværdikilder. Rapportér antal teknisk registrerede, indholdsanalyserede og uafsluttede højværdikilder; sammenlign ikke teknisk søgning med fuld læsning. Før ny kørsel: genbrug kun verificerbar, kildebaseret fremdrift og tjek ændrede kilder. Brug aldrig tidligere AI-noter som selvstændigt fagligt bevis.
 
 ## 3. Vurder kilderne før du skriver
+
+V1.4: Ukendt ophav er ikke i sig selv udelukkelsesgrund. Registrér filen, læs indholdet og verificér faglige påstande. Brug kontrollerede dele som supplerende træning; ikke som bevis for undervisning uden dokumentation. Andre kendte AI-noter kan tilsvarende give verificerbare øvelser. Projektets egne tidligere output bruges til sammenligning og verificerbar genoptagelse.
 
 Klassificér hver kilde: officiel regel; officiel vejledning/evaluering; lærerens instruktion/skabelon; faglig lærebog/primærtekst; elevens noter/besvarelse; lærerfeedback; AI-forklaring. Kildens funktion afgør rang: officielle regler for prøvekrav; fagligt autoritative kilder for fakta/metode; originalværket for tekstnedslag; lokale lærerark for klassens arbejdsmetoder. Elevens tidligere svar er eksempler, ikke facit. Bevar relevante lokale instruktioner, trin, forbehold, struktur og anbefalede omfang, men adskil dem fra officielle krav. Ved modstrid: vis hvad der er uenigt, kontroller og forklar usikkerheden. Gæt ikke.
 
@@ -74,6 +78,8 @@ Indled med kort søgeguide og opgaveorienteret quick-reference. For hver priorit
 For hvert verificeret vigtigt begreb/metode/figur skal der være en rigtig forklaring eller et direkte opslag til den, ikke blot en fil i originalregistret. Skeln hovedopslag fra sekundære henvisninger; medtag alle relevante fund og de øvrige originalstier. Rangér 1–3 primære kilder med en kort konkret begrundelse, og adskil lovende ulæste kilder fra verificerede. Tilføj navigationssidetal og bogmærker hvis understøttet. Brug fagets undervisningssprog, almindelige aliaser og passende tegnvarianter (CO2/CO₂, osv.). Rank efter faktisk relevans, klarhed, kildens autoritet og egnethed, ikke antal ordmatch. Ingen falske rangeringer.
 
 ## 7. Kontrol før aflevering
+
+V1.4: Afstem alle matrix-ID'er, emner og faktiske 07-varianter i henholdsvis 03 og 00. Kontrollér metodebetingelser og definitioner foruden beregninger. Gem 01 efter de øvrige supplerende PDF'er er faktisk gemt og verificeret; 00 sidst. Rapportér version, profiler, ID-dækning og dokumenterede forskelle i inputinventar.
 
 **V1.3:** gennemfør fagreferencens dækningsport. Alle verificerede mål/kernestofrækker skal have to separate statusser (lokal evidens og studiepakke); også manglende materiale skal fremgå af 03 og 00. Test mindst ét relevant eksempel pr. centralt emneområde, flere naturlige søgealiaser og korrekte figurer/formler. Kontrollér alle genererede regnestykker uafhængigt. Begrund kilderangering. 01 skal produceres efter øvrige supplerende PDF'er, og 00 sidst.
 
