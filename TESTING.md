@@ -147,6 +147,14 @@ Brug et **syntetisk** datasæt, der indeholder en billedfil med relevant naturfa
 - [ ] Kilderangering begrundet; 07-varianter kan findes via 00 når relevant; 01 genereret efter supplerende PDF'er og 00 sidst.
 - [ ] V1.1's placering, versionering og alle beskyttelsesregler bevares.
 
+## Test 8 — V1.3.1: Fag-for-fag kilder
+
+- [ ] Vælg elevens konkrete fag/niveau via `subjects/FAGKILDEREGISTER.md`; læs den linkede profil og den faktisk gældende officielle kilde. Registrér hvilken version og hvilke afsnit er læst.
+- [ ] Kontrollér forskellen mellem Matematik C/B, NF og selvstændig Biologi/Geografi/Kemi C, KS og selvstændig Religion/Samfundsfag C. Overfør ikke prøvekrav mellem dem.
+- [ ] Test et fag uden detaljeret profil (fx valgfag): følg officiel dokumentindgang og lav korrekt privat fagmatrix. Hvis niveau/plan ikke kan verificeres, markér usikkerhed, ikke opdigtede krav.
+- [ ] Kildeindgange og materialesøgeforslag bliver ikke fremstillet som officielle krav eller bekræftet aktuelt HF & VUC FYN-udbud.
+- [ ] Find fagets karakteristiske materialer og omsæt dem til øvelser, ikke generiske fagordsoversigter. Skeln egen elevproduktion og faktisk dokumenteret empiri fra syntetiske eksempler.
+
 ## Testrapport
 
 Registrér dato, testansvarlig, lagringsform, fag, hvilke filer der blev tilgået, hvilke checks bestod/fejlede og observerede tekniske begrænsninger. Del aldrig private testdokumenter offentligt.
