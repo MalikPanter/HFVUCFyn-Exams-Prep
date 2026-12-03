@@ -44,7 +44,7 @@ KILDE: [konkret verificeret ordbogsreference]
 ## Sådan udvælges stavevarianter
 
 1. **Start med fagets ordforråd**, de ord eleven faktisk møder i sit materiale, plus en afgrænset liste over hyppige danske stave- og grammatikproblemer.
-2. **Verificér korrekt stavning** med den officielle [Retskrivningsordbog](https://ro.dsn.dk/) / [Dansk Sprognævn](https://dsn.dk/) eller en anden relevant, rettighedsmæssigt tilladt kilde. Dokumentér kilde og tilgængelighed. Undlad at påstå, at en form er korrekt, hvis den ikke er kontrolleret.
+2. **Verificér korrekt stavning** med den officielle [Retskrivningsordbog 5.1 (gældende udgave)](https://ro.dsn.dk/) / [Dansk Sprognævn](https://dsn.dk/) eller en anden relevant, rettighedsmæssigt tilladt kilde. Dokumentér kilde og tilgængelighed. Undlad at påstå, at en form er korrekt, hvis den ikke er kontrolleret.
 3. Generér kun **afgrænsede, plausible fejltyper** (én manglende/ekstra/ombyttet bogstav, e/æ, å/aa hvor relevant, dobbeltkonsonant, sammensætning/mellemrum, nutids-r, sprogfagets karakteristiske fejl). En fejlvariant kan pege på flere korrekte ord: oplist alle rimelige kandidater, **gæt ikke én entydig rettelse**.
 4. Sortér, fjern dubletter, og tag kun validerede opslag med. Afsæt en grænse for omfang, så PDF'en forbliver søgbar og brugbar. Dokumentér antal **verificerede** ord, **genererede** stavevarianter og **tvetydige** opslag. **Sig aldrig `alle mulige stavefejl` eller `alle danske ord`.**
 5. Tilføj en **grammatiksektion** med relevante regler forklaret på elevsprog, især kontekstvalg som `ligge/lægge`, `nogen/nogle`, `sin/hans/hendes`, nutids-r og sammensatte ord. En statisk PDF kan ikke læse en hel elevsætning og vælge rigtigt automatisk.
@@ -52,13 +52,13 @@ KILDE: [konkret verificeret ordbogsreference]
 
 ## Copyright og kvalitet
 
-- **Kopiér ikke hele kommercielle ordbøger**, masseudtræk eller deres beskyttede definitioner. Et link til en offentlig ordbog er ikke i sig selv en ret til at genudgive hele ordbogen offline. Lær at kontrollere hvert ord og skriv egne, korte forklaringer.
+- **Kopiér ikke hele kommercielle eller officielle ordbøger**, masseudtræk eller deres beskyttede definitioner. [Dansk Sprognævn beskriver](https://dsn.dk/organisation-og-lovgivning/about-the-danish-language-council/), at deres komplette ordlister til sprogteknologi ikke må integreres i en **selvstændig dansk retskrivningsordbog**. Et link til en offentlig ordbog er ikke i sig selv en ret til at genudgive hele ordbogen offline. Derfor skal denne funktion være et selvstændigt, begrænset og originalt **studiehjælpemiddel** med et kurateret udvalg; evt. større fulddækning kræver juridisk/kontraktlig afklaring. Lær at kontrollere hvert ord og skriv egne, korte forklaringer.
 - Udled aldrig et komplet ordforråd af en "AI-gættet" liste uden kontrol; ved meget stor liste må projektet beskrive en realistisk delmængde frem for falsk fuldstændighed.
 - Lav ikke en levende staveassistent eller et nyt program som "genvej" til at omgå eksamensregler. Denne del er en **passiv, på forhånd genereret PDF**. Den bruger ikke generativ AI under prøven.
 
 ## Eksamensregler — check før hver generering og før eleven bruger PDF'en
 
-Den officielle [hjælpemiddeloversigt opdateret 23. februar 2026](https://uvm.dk/media/iuppxvjr/260223-hjaelpemiddeloversigt-til-gymnasiale-proever.pdf) angiver:
+Den officielle [hjælpemiddeloversigt opdateret 7. april 2026](https://uvm.dk/media/odslzaxr/260407-25_31776-4-hjaelpemiddeloversigt-til-de-gymnasiale-proever-2026-april-2002218_1_1.pdf) angiver:
 - `§ 30`: Fysisk og lokalt lagret materiale er som udgangspunkt tilladt, **medmindre** bestemmelser for prøven eller læreplanen siger andet (side 4).
 - Gængs **stave- og grammatikkontrol i eget tekstbehandlingsprogram** (fx Word med bølgestreg og manuel rettelse) er tilladt; **omskrivningsforslag, AI-genereret tekst og avancerede redigeringsværktøjer** er ikke (side 10–11).
 - Den digitale ordbogs særregler (side 9–10), bl.a. forbud mod oversættelse af hele udtryk og hjælpemidler, hvis primære formål er formbestemmelse, skal ikke forveksles med en **statisk lokal læse-PDF**.
