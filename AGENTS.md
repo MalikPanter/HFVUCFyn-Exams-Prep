@@ -60,7 +60,9 @@ Mark `SOURCE-VERIFIED EXAMPLE — NOT VERIFIED FOR A SPECIFIC STUDENT` if the cu
 - Virtual organization never moves or renames source materials. Creating new files, including one new index in a subject root if allowed, does not authorize modification of original files.
 - Do not modify README onboarding flow in a way that requires any particular cloud service, website or app.
 
-## V1.2 exam-ready workflow
+## V1.3 exam-ready workflow
+
+Before student content analysis, build a version-specific official curriculum reference matrix using `templates/SUBJECT_REFERENCE_WORKFLOW.md` and `subjects/FAGFOKUS_OG_MATERIALE.md`. The latter is a broad discovery aid, not a verified curriculum for every level. Read all applicable objectives, core content, supplementary/local requirements, exam modes and criteria. Seek subject-specific evidence (data, original texts, practical work, diagrams, code, audio); distinguish local evidence from generated study coverage; track missing topics and provide separately labelled verified supplements where possible. Do not upload student data. Validate subject-specific representations and calculations and keep the existing folder layout.
 
 Prioritize broad source triage followed by deep review of official requirements, teacher resources and academic materials, primary evidence, student work/feedback and remaining sources. Do not equate short-file throughput with coverage. Track unreviewed high-value sources. Preserve all important sub-concepts and substantive source passages, allow the compendium to expand, and create source-grounded cross-text or method connections. Use the reusable Danish spelling seed at `subjects/dansk-a/STAVEGRUNDLAG.md` without treating it as comprehensive. Check math and other subjects by actual level and individual exam-part restrictions.
 
