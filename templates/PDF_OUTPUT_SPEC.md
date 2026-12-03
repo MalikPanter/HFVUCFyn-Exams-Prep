@@ -22,6 +22,7 @@ Læs også [EXAM_READY_WORKFLOW.md](EXAM_READY_WORKFLOW.md), den obligatoriske V
 
 - **Placering:** Direkte i fagets `AI-Generated/`-mappe som en helt ny fil med unik dato/version (hvis oprettelse i den valgte lagring er mulig), uden for den daterede undermappe med supplerende PDF'er. Hvis der ikke er fagmapper, brug en ny fagopdelt outputmappe uden at ændre originalerne. Hvis skrivning ikke er mulig, levér index-PDF'en **særskilt i samtalen** til manuel placering.
 - **Omfang:** Alle faktisk gennemgåede originale dokumenter, **selvstændige JPG/JPEG/PNG/WEBP-billedfiler**, indlejrede figurer, præsentationer, tilgængelige audio/video + alle nye AI-genererede PDF'er. **Alle fundne originale filer skal med i filoversigten, uanset om indholdet kunne analyseres.** Angiv utilgængelige/ikke-gennemgåede filer som begrænsninger; intet må gemmes bag en falsk påstand om fuldstændighed.
+- **Fuld faglig søgning:** Hvert væsentligt verificeret underbegreb, model, formel, figur og metode skal kunne findes med konkret forklaring eller præcis sidehenvisning. Et filnavn alene er ikke et brugbart fagligt opslag. Hold indeks kort, men bevar alle relevante fund og originalstier; anbefalede kilder har kort begrundelse, og ulæste lovende kilder markeres separat.
 - **Opgaveorienteret opslag:** Faktiske søgestrenge med almindelige elevspørgsmål, opgaveverber og fagord; kort direkte svar/metode; 1–3 bedste verificerede kilder med begrundet rang og præcis placering, derefter øvrige referencer. Rå teksttræf i separat register. Søgning er eksakt tekst, ikke semantisk.
 - **Indhold:** En kort startside med `SÅDAN SØGER DU`, indholdsfortegnelse, **alfabetisk emneindeks**, tematisk emneoversigt, oversigt over kildetyper og henvisninger til AI-PDF'er.
 - **Hver reference:** Emne og synonymer, **kort beskrivelse af indholdet**, præcis **oprindelig filnavn**, sti/undermappe, kildeformat og verificeret **side/slide/figur/billede/afsnit/tidsstempel**. For AI-genereret PDF: faktisk filnavn og verificeret side.
@@ -97,6 +98,7 @@ Rapporten skal tydeligt oplyse, om resultatet dækker en **udvalgt mappe** eller
 - Sørg for, at hovedindekset kan finde disse øveafsnit med søgeordene `mundtlig` og `skriftlig` og nøjagtige sidehenvisninger.
 
 - **Vægt fagets dokumenterede kompetencer og bedømmelseskriterier**, ikke bare en generisk emneliste; medtag praktiske metoder, tekstanalyse, kilder, regnebegrundelser eller forsøgsdata efter faget.
+- Kompendiet må være længere end indekset, når det kræves for at forklare fagets verificerede underbegreber, metoder, modeller og formler. Ingen fast én-side-pr.-emne-grænse. Medtag konkret perspektiveringsoversigt for relevante læste værker eller forbindelser mellem formler, data, figurer og metoder med kildehenvisninger. Bevar nødvendige detaljer fra lærerark. For matematik: forklar hvert symbol, forudsætninger, mellemregninger, metodevalg og kontrol af resultat/enheder; adskil træning uden/med værktøjer.
 - For centrale emner: grundniveau, anvendelse og fordybelse, med gennemarbejdet eksempel og begrundede forbindelser mellem verificerede værker, metoder, figurer og data. Bevar relevante lokale instruktioner, men mærk deres kilde og status.
 - Ét selvstændigt søgbart hæfte med korte, selvstændigt formulerede forklaringer af de emner, som reelt kunne udledes af elevens dokumenter og verificerede læreplanskrav.
 - Skal fungere som **offline repetition uden adgang til originalfilerne**. Medtag nødvendige forklaringer, definitioner, regneeksempler og tydeligt mærkede supplerende noter.
@@ -105,7 +107,7 @@ Rapporten skal tydeligt oplyse, om resultatet dækker en **udvalgt mappe** eller
 
 ### `07_STAVE_OG_GRAMMATIKOPSLAG_<FAG>_<DATO-VERSION>.pdf` (valgfri)
 
-- Lav kun hvis det konkrete fag har en relevant skriftlig prøve og hjælp til stavning/grammatik er nyttigt for eleven.
+- Lav kun hvis det konkrete fag har en relevant skriftlig prøve og hjælp til stavning/grammatik er nyttigt for eleven. For Dansk, genbrug det kildeangivne [stavegrundlag](../subjects/dansk-a/STAVEGRUNDLAG.md), tilføj kontrollerede elevrelevante ord, og aflever et begrænset opslag med tal/status frem for at springe alt over, hvis større udvidelse ikke kan verificeres.
 - PDF'en skal indeholde **de konkrete fejlstavninger som søgbar tekst**, ikke kun korrekt stavede ord. `Ctrl+F` er en eksakt tekstsøgning og finder ellers ikke fejlformen.
 - Skriv kildekontrolleret korrekt stavemåde, en kort forklaring og fx korrekt bøjningsform; mærk ord der er **forskellige gyldige ord** og skal vælges efter kontekst (fx `ligger/lægger`) adskilt fra sikre stavefejl.
 - Brug et realistisk udvalgt ordforråd og plausible fejlstavninger; **påstå aldrig at dække alle danske ord eller alle tænkelige fejl**. Enorme, ukontrollerede lister er dårligere end et pålideligt, hurtigt opslag.
