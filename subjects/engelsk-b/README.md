@@ -17,6 +17,17 @@ Pkt. **4.3** fremhæver forskelligt ved de to delprøver:
 
 Pkt. **4.2** beskriver skriftlig og mundtlig prøve samt ukendt prøvemateriale ved den mundtlige. **Dette er ikke en garanti for elevens læreplansår.**
 
+## V1.3 — faglig referenceramme (2024, pkt. 2.1–2.3)
+
+Kontrolleret 03.12.2026 i [læreplanen](https://uvm.dk/media/h0mpyar4/240613-engelsk-b-toaarigt-hf-august-2024.pdf), s. 1–2. Søg efter alle relevante kompetencer og ikke kun skriftlige tekster:
+
+- Sprog: grammatik og korrekthed, tegnsætning, ordforråd, idiomer, udtale, kommunikationsstrategier og sproglig variation. Find øvelser, lyd, dialog og rettelser.
+- Tekst: forskellige genrer af fiktion og sagprosa, et skrevet værk, analysebegreber og tekstopbygning. Find autentiske originaler og værkliste; dokumentér tekstbelæg.
+- Kultur og samfund: britiske og amerikanske forhold, andre engelsksprogede regioner, historisk/aktuel kontekst og engelsk som globalt kommunikationssprog. Find faktiske undervisningstemaer og relevante kilder.
+- Metode: forstå, fremstille og diskutere; perspektivere historisk, kulturelt og samfundsmæssigt; kildekritik og dokumentation. Giv samtaleøvelser på engelsk, selvstændig skriftlig træning og kontekstbestemt grammatikhjælp.
+
+Dette er grupperede søgenøgler, ikke en komplet gengivelse af læreplanen. Kontrollér hver officiel række og holdets eget supplerende stof via [fagreference-workflow](../../templates/SUBJECT_REFERENCE_WORKFLOW.md).
+
 ## Sådan bør elevens PDF skrives
 
 På letforståeligt **engelsk**, med korte forklaringer af fx *analyse*, *interpretation*, *perspective*, *text evidence* og grammatik, og med realistiske men tydeligt **AI-skabte** øvelseseksempler. Man må ikke erstatte sproglig præcision med generiske essayskabeloner.
