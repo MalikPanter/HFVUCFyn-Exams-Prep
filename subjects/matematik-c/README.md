@@ -2,6 +2,10 @@
 
 **Status:** Kildeindgang, ikke færdigt pensum.
 
+## V1.4 — færdig genbrugsmatrix
+
+[Matematik C 2024](MATRIX_HF_2024.md) — 67 kontrol-ID'er. Afstem hver metode, fx analytisk/grafisk/digital ligningsløsning særskilt. Tjek definitioner og regneoperationers betingelser: ækvivalent ligningstransformation ved multiplikation/division kræver samme ikke-nul tal.
+
 ## Kildeverificeret eksempel: Matematik C på toårigt hf, 2024
 
 [Officiel læreplan, Matematik C toårigt hf august 2024](https://uvm.dk/media/0e1jxnvs/240613-matematik-c-toaarig-hf-august-2024.pdf) — **kontrollér elevens gældende planår**.
